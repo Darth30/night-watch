@@ -1,0 +1,20 @@
+[Unit]
+Description=Night Watch overnight perp market risk watch
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/night-watch
+EnvironmentFile=/opt/night-watch/.env
+ExecStart=/usr/bin/node src/index.js run
+# A killed or crashed run resumes from state/checkpoint.json and state/night.json.
+Restart=on-failure
+RestartSec=15
+User=nightwatch
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/night-watch/state /opt/night-watch/runs
+
+[Install]
+WantedBy=multi-user.target

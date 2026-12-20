@@ -1,0 +1,7 @@
+# Start the night at 22:00 local time. A finished night exits at once with
+# "already has a morning report", so an extra or repeated start is harmless,
+# and a start after a crash resumes the unfinished night.
+0 22 * * * cd /opt/night-watch && set -a && . ./.env && set +a && /usr/bin/node src/index.js run >> runs/cron.log 2>&1
+
+# Retry every 10 minutes through the night so a crash is picked up quickly.
+*/10 22-23,0-7 * * * cd /opt/night-watch && set -a && . ./.env && set +a && /usr/bin/node src/index.js run >> runs/cron.log 2>&1
