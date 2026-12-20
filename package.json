@@ -15,7 +15,7 @@
     "status": "node src/index.js status",
     "report": "node src/index.js report",
     "test": "node --test test/*.test.js",
-    "coverage": "node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test-reporter=spec --test-reporter-destination=stdout test/*.test.js",
+    "coverage": "mkdir -p coverage && node --test --experimental-test-coverage --test-reporter=lcov --test-reporter-destination=coverage/lcov.info --test-reporter=spec --test-reporter-destination=stdout test/*.test.js",
     "lint": "eslint .",
     "demo:crash": "node scripts/demo-crash.js"
   },
