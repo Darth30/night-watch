@@ -6,6 +6,9 @@ import {
   ProviderRegistry,
   ToolRegistry,
 } from "@future-agi/omega-core";
+import { createCheckpointStore } from "./checkpoint.js";
+import { createLogger } from "./logger.js";
+import { createMarketSource } from "./market.js";
 import { buildWorkflow } from "./workflow.js";
 
 export function cycleIdFor(night, cycle) {
@@ -66,4 +69,12 @@ export function createCycleRunner({ config, source, model, logger, checkpoints }
   }
 
   return { runCycle, built };
+}
+
+export function createStack({ config, model, night, source }) {
+  const market = source || createMarketSource(config);
+  const logger = createLogger({ runsDir: config.runsDir, night });
+  const checkpoints = createCheckpointStore(config.stateDir);
+  const runner = createCycleRunner({ config, source: market, model, logger, checkpoints });
+  return { source: market, logger, checkpoints, runner };
 }
