@@ -2,6 +2,7 @@ import path from "node:path";
 import { cyclesPerNight } from "./config.js";
 import { createStack } from "./cycle.js";
 import { readJson, writeJsonAtomic } from "./fsutil.js";
+import { writeMorningReport } from "./report.js";
 
 const MINUTE_MS = 60_000;
 
@@ -81,7 +82,7 @@ export function alreadyReported(config, night) {
 }
 
 export async function runNight(deps) {
-  const { config, model, maxCycles, source, finalize = async () => {} } = deps;
+  const { config, model, maxCycles, source, finalize = writeMorningReport } = deps;
   const now = deps.now || (() => new Date());
   const sleep = deps.sleep || ((ms) => new Promise((resolve) => setTimeout(resolve, ms)));
   const night = deps.night || nightIdFor(now());
