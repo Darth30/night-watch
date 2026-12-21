@@ -4,6 +4,12 @@ import { functionModel } from "@future-agi/omega-core/testing";
 import { loadConfig } from "../src/config.js";
 import { createStack } from "../src/cycle.js";
 
+// Spawned with an IPC channel: never outlive the parent, even one that was SIGKILLed.
+if (process.send) {
+  process.once("disconnect", () => process.exit(1));
+  if (!process.connected) process.exit(1);
+}
+
 const [night = "crash-night", cycleArg = "0"] = process.argv.slice(2);
 const config = loadConfig(process.env);
 const model = functionModel({ id: "hanging-model", respond: () => new Promise(() => {}) });

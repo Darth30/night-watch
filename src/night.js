@@ -49,6 +49,12 @@ function pickCursor({ config, night, now }) {
   return { cursor: newCursor(night, now().toISOString()), resumed: false };
 }
 
+// A night is unfinished until its morning report is written, whatever today's date is.
+function unfinishedNight(config) {
+  const cursor = loadCursor(config.stateDir);
+  return cursor && !alreadyReported(config, cursor.night) ? cursor.night : null;
+}
+
 async function waitUntilDue({ cursor, config, cycle, now, sleep }) {
   const wait = cycleDueAt(cursor, config.cycleMinutes, cycle) - now().getTime();
   if (wait > 0) await sleep(wait);
@@ -85,7 +91,7 @@ export async function runNight(deps) {
   const { config, model, maxCycles, source, finalize = writeMorningReport } = deps;
   const now = deps.now || (() => new Date());
   const sleep = deps.sleep || ((ms) => new Promise((resolve) => setTimeout(resolve, ms)));
-  const night = deps.night || nightIdFor(now());
+  const night = deps.night || unfinishedNight(config) || nightIdFor(now());
   if (alreadyReported(config, night)) {
     return { night, alreadyDone: true, message: `night ${night} already has a morning report` };
   }

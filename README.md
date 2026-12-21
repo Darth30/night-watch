@@ -22,7 +22,7 @@ Commands (`node src/index.js ...`):
 
 | Command | What it does |
 | --- | --- |
-| `run [--night YYYY-MM-DD] [--max-cycles N]` | Run or resume tonight's watch. A finished night exits with "already has a morning report". |
+| `run [--night YYYY-MM-DD] [--max-cycles N]` | Run or resume tonight's watch. Without `--night`, a night that has no morning report yet is resumed first, even after the UTC date has changed. A finished night exits with "already has a morning report". |
 | `status` | Show the night cursor and the nightly schedule. |
 | `report [--night YYYY-MM-DD]` | Rebuild the morning report from saved findings. |
 

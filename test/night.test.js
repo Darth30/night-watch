@@ -121,6 +121,40 @@ test("a done cursor with no schedule is finalized without running cycles", async
   cleanup(dir);
 });
 
+test("run without a night resumes an unfinished night after the UTC date changed", async () => {
+  const { dir, config, clock, deps } = harness();
+  const cursor = newCursor("2026-03-01", START.toISOString());
+  cursor.completed = [0, 1];
+  cursor.nextCycle = 2;
+  saveCursor(config.stateDir, cursor);
+  clock.t = Date.parse("2026-03-02T03:00:00.000Z");
+  delete deps.night;
+  const out = await runNight({ ...deps, maxCycles: 4 });
+  assert.equal(out.night, "2026-03-01");
+  assert.equal(out.cursor.startedAt, START.toISOString());
+  assert.deepEqual(out.cursor.completed, [0, 1, 2, 3]);
+  assert.equal(deps.source.calls, 2);
+  assert.equal(loadSchedule(config.stateDir).lastNight, "2026-03-01");
+
+  const next = await runNight({ ...deps, maxCycles: 1 });
+  assert.equal(next.night, "2026-03-02");
+  cleanup(dir);
+});
+
+test("run without a night writes the missing report of an earlier done night", async () => {
+  const { dir, config, clock, deps } = harness();
+  const cursor = newCursor("2026-03-01", START.toISOString());
+  cursor.done = true;
+  saveCursor(config.stateDir, cursor);
+  clock.t = Date.parse("2026-03-02T22:00:00.000Z");
+  delete deps.night;
+  const out = await runNight(deps);
+  assert.equal(out.night, "2026-03-01");
+  assert.equal(deps.source.calls, 0);
+  assert.equal(loadSchedule(config.stateDir).lastNight, "2026-03-01");
+  cleanup(dir);
+});
+
 test("a new night replaces a cursor of another night; night id defaults to the clock date", async () => {
   const { dir, config, deps } = harness();
   saveCursor(config.stateDir, newCursor("old", START.toISOString()));

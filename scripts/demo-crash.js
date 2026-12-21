@@ -26,28 +26,40 @@ function waitFor(check, timeoutMs, label) {
   const deadline = Date.now() + timeoutMs;
   return new Promise((resolve, reject) => {
     const timer = setInterval(() => {
-      if (check()) {
+      try {
+        if (check()) {
+          clearInterval(timer);
+          resolve();
+        } else if (Date.now() > deadline) {
+          throw new Error(`timed out waiting for ${label}`);
+        }
+      } catch (error) {
+        // A throw out of a timer would skip the caller's cleanup.
         clearInterval(timer);
-        resolve();
-      } else if (Date.now() > deadline) {
-        clearInterval(timer);
-        reject(new Error(`timed out waiting for ${label}`));
+        reject(error);
       }
     }, 25);
   });
 }
 
-export async function spawnAndKill({ home, night, cycle, timeoutMs = 20000 }) {
+// The IPC channel closes when this process dies, however it dies, and the child then exits.
+export function spawnHanging({ home, night, cycle }) {
+  const env = { ...process.env, MARKET_SOURCE: "fixture", NIGHT_WATCH_HOME: home, FETCH_BACKOFF_MS: "1" };
+  return spawn(process.execPath, [HANGING, night, String(cycle)], { env, stdio: ["ignore", "ignore", "ignore", "ipc"] });
+}
+
+export async function spawnAndKill({ home, night, cycle, timeoutMs = 20000, onSpawn }) {
   const config = demoConfig(home);
   const stepsFile = path.join(config.runsDir, night, "steps.jsonl");
   const cycleId = `${night}#${cycle}`;
-  const env = { ...process.env, MARKET_SOURCE: "fixture", NIGHT_WATCH_HOME: home, FETCH_BACKOFF_MS: "1" };
-  const child = spawn(process.execPath, [HANGING, night, String(cycle)], { env, stdio: "ignore" });
+  const child = spawnHanging({ home, night, cycle });
+  onSpawn?.(child);
   const exited = new Promise((resolve) => child.once("exit", (code, signal) => resolve({ code, signal })));
   try {
     await waitFor(() => startedNodes(stepsFile, cycleId).includes("analyst"), timeoutMs, "analyst to start");
   } finally {
     child.kill("SIGKILL");
+    await exited;
   }
   return exited;
 }
