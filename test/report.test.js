@@ -6,6 +6,7 @@ import {
   buildSummary,
   latestNotes,
   loadFindings,
+  loggedHours,
   renderReport,
   reportPath,
   summarizeCoins,
@@ -16,7 +17,8 @@ import { loadConfig } from "../src/config.js";
 import { runNight } from "../src/night.js";
 import { createRulesModel } from "../src/model.js";
 import { findingsPath } from "../src/agents/analyst.js";
-import { writeJsonAtomic } from "../src/fsutil.js";
+import { appendJsonl, writeJsonAtomic } from "../src/fsutil.js";
+import { stepsPath } from "../src/logger.js";
 import { cleanup, tmpDir } from "./helpers.js";
 
 function market(coin, over = {}) {
@@ -38,6 +40,13 @@ function seedFindings(config, night) {
   ];
   for (const r of rows) writeJsonAtomic(findingsPath(config.stateDir, night, r.cycle), { night, ...r });
   return rows;
+}
+
+function seedLog(config, night, times) {
+  const file = stepsPath(config.runsDir, night);
+  appendJsonl(file, { ts: "2026-03-01T20:00:00.000Z", kind: "night.started" });
+  times.forEach((ts, cycle) => appendJsonl(file, { ts, kind: "cycle.started", cycleId: `${night}#${cycle}` }));
+  appendJsonl(file, { ts: "2026-03-02T12:00:00.000Z", kind: "report.written" });
 }
 
 test("memory keeps one summary per night and returns the last five others, newest first", async () => {
@@ -76,6 +85,7 @@ test("renderReport lists every required section", () => {
   const dir = tmpDir();
   const config = loadConfig({ NIGHT_WATCH_HOME: dir, CYCLE_MINUTES: "30" }, dir);
   seedFindings(config, "n");
+  seedLog(config, "n", ["2026-03-01T22:00:00.000Z", "2026-03-01T23:00:00.000Z"]);
   const cursor = { completed: [0, 1], failed: [2] };
   const summary = buildSummary({ config, night: "n", cursor });
   const text = renderReport(summary, [{ night: "m", cycles: 4, alerts: 2, hours: 2 }]);
@@ -83,7 +93,14 @@ test("renderReport lists every required section", () => {
   assert.match(text, /Cycles completed: 2 \(failed: 1\)/);
   assert.match(text, /Hours covered: 1\.0/);
   assert.match(text, /Alerts: 2/);
-  assert.match(text, /\| BTC \| 101\.0000 \| -0\.000700 \| 10\.00% \| -30\.00 \| 2 \|/);
+  assert.match(text, /\| BTC \| 100\.0000 \| 101\.0000 \| \+1\.00% \| -0\.000700 \| 10\.00% \| -30\.00 \| 2 \|/);
+  assert.equal(
+    text.split("\n")[2],
+    "Night Watch followed 2 coins over 1.0 hours and raised 2 alerts on BTC. " +
+      "The biggest price move was BTC, up 1.00%. " +
+      "The strongest alert was the BTC funding rate, at 1.4 times its limit.",
+  );
+  assert.doesNotMatch(text, /How close each coin came/);
   assert.match(text, /1\. BTC funding -0\.0007/);
   assert.match(text, /Cycle 1: BTC funding is hot/);
   assert.match(text, /\| m \| 4 \| 2 \| 2\.0 \|/);
@@ -97,8 +114,58 @@ test("renderReport copes with an empty night and no history", () => {
   assert.match(text, /No analyst notes\./);
   assert.match(text, /No earlier nights in memory\./);
   const row = renderReport({ night: "n", cycles: 0, failedCycles: 0, hours: 0, alerts: 0, topAlerts: [], notes: [],
-    coins: [{ coin: "X", lastMark: null, peakFunding: 0, peakBasisBps: 0, oiChangePct: null, alerts: 0 }] }, []);
-  assert.match(row, /\| X \| n\/a \| 0\.000000 \| n\/a% \| 0\.00 \| 0 \|/);
+    coins: [{ coin: "X", firstMark: null, lastMark: null, priceChangePct: null, peakFunding: 0, peakBasisBps: 0, oiChangePct: null, alerts: 0 }] }, []);
+  assert.match(row, /\| X \| n\/a \| n\/a \| n\/a \| 0\.000000 \| n\/a% \| 0\.00 \| 0 \|/);
+  assert.match(row, /\| X \| n\/a \| n\/a \| n\/a \|/);
+});
+
+test("hours covered is the logged time between the first and last cycle, not cycles x length", async () => {
+  const dir = tmpDir();
+  const config = loadConfig({ NIGHT_WATCH_HOME: dir, CYCLE_MINUTES: "30" }, dir);
+  assert.equal(loggedHours(config.runsDir, "n"), null);
+  seedLog(config, "n", ["2026-03-01T21:30:00.000Z", "2026-03-02T01:00:00.000Z", "2026-03-02T05:00:00.000Z"]);
+  const cursor = { completed: Array.from({ length: 16 }, (_, i) => i), failed: [] };
+  const { file, summary } = await writeMorningReport({ config, night: "n", cursor, memory: openMemory(dir) });
+  assert.equal(summary.hours, 7.5);
+  assert.match(fs.readFileSync(file, "utf8"), /Hours covered: 7\.5/);
+  cleanup(dir);
+});
+
+test("comparison takes an earlier night's hours from its log rather than the stored number", async () => {
+  const dir = tmpDir();
+  const config = loadConfig({ NIGHT_WATCH_HOME: dir }, dir);
+  const memory = openMemory(dir);
+  await saveNightSummary(memory, { night: "old", cycles: 16, failedCycles: 0, alerts: 0, hours: 8 });
+  seedLog(config, "old", ["2026-03-01T21:30:00.000Z", "2026-03-02T05:00:00.000Z"]);
+  const { file } = await writeMorningReport({ config, night: "n", cursor: { completed: [], failed: [] }, memory });
+  assert.match(fs.readFileSync(file, "utf8"), /\| old \| 16 \| 0 \| 7\.5 \|/);
+  cleanup(dir);
+});
+
+test("a quiet night shows prices, a short summary and how close each coin came to each limit", () => {
+  const dir = tmpDir();
+  const config = loadConfig({ NIGHT_WATCH_HOME: dir }, dir);
+  const night = "quiet";
+  const cycles = [
+    [market("BTC", { markPx: 200, oiChangePct: null }), market("ETH", { oiChangePct: null })],
+    [market("BTC", { markPx: 196, funding: -0.0002, oiChangePct: -4, basisBps: -5 }), market("ETH", { markPx: 101, oiChangePct: 1 })],
+  ];
+  cycles.forEach((markets, cycle) =>
+    writeJsonAtomic(findingsPath(config.stateDir, night, cycle), { night, cycle, markets, flags: [], notes: "" }),
+  );
+  seedLog(config, night, ["2026-03-01T22:00:00.000Z", "2026-03-01T22:30:00.000Z"]);
+  const text = renderReport(buildSummary({ config, night, cursor: { completed: [0, 1], failed: [] } }), []);
+  assert.equal(
+    text.split("\n")[2],
+    "Night Watch followed 2 coins over 0.5 hours and raised no alerts. " +
+      "The biggest price move was BTC, down 2.00%. " +
+      "The closest call was the BTC one-cycle open-interest jump, which reached 80% of its alert limit.",
+  );
+  assert.match(text, /\| BTC \| 200\.0000 \| 196\.0000 \| -2\.00% \|/);
+  assert.match(text, /\| ETH \| 100\.0000 \| 101\.0000 \| \+1\.00% \|/);
+  assert.match(text, /\| BTC \| 0\.000200 of 0\.000500 \(40%\) \| 4\.00 of 5\.00 \(80%\) \| 5\.00 of 25\.00 \(20%\) \|/);
+  assert.match(text, /\| ETH \| 0\.000100 of 0\.000500 \(20%\) \| 1\.00 of 5\.00 \(20%\) \| 1\.00 of 25\.00 \(4%\) \|/);
+  cleanup(dir);
 });
 
 test("a full fixture night writes the report, memory entry and compares with the next night", async () => {

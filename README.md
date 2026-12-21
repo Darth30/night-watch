@@ -51,7 +51,7 @@ It starts a cycle whose model never answers, sends SIGKILL during the analyst st
 ## Output
 
 - `runs/<night>/steps.jsonl` and `runs/<night>/run.log`: step events and readable log lines.
-- `runs/<night>/morning-report.md`: cycles, hours covered, alerts, per-coin table, top alerts, latest analyst notes, and a comparison with the last five nights from Omega memory (`state/memory.json`).
+- `runs/<night>/morning-report.md`: a short plain-English summary, cycles, hours covered (real time from the first to the last cycle in the log), alerts, per-coin table with first and last price and overnight change, top alerts, how close each coin came to each alert limit (only on a night with no alerts), latest analyst notes, and a comparison with the last five nights from Omega memory (`state/memory.json`).
 
 ## Configuration
 
@@ -73,8 +73,9 @@ CI runs lint, coverage and a SonarQube Cloud scan (`SONAR_TOKEN` secret required
 
 ## Built with
 
-- [Omega](https://github.com/future-agi/omega) (`@future-agi/omega-core`, `-sdk`, `-memory`)
-- Claude Code (Tirion), a supporting tool used to write and test this project
+- **Tirion by Sonar**, the main build tool: it wrote the project's code, running Claude Sonnet 5.5 through Claude Code.
+- **Claude Code**, a supporting tool: setup, checking the build, pushing to GitHub, suggesting fixes, and the service that restarts a night after a crash.
+- [Omega](https://github.com/future-agi/omega) (`@future-agi/omega-core`, `-sdk`, `-memory`), the agent framework.
 
 ## License
 

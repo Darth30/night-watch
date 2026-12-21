@@ -30,9 +30,13 @@ function statusOf(event) {
   return "failed";
 }
 
+export function stepsPath(runsDir, night) {
+  return path.join(runsDir, night, "steps.jsonl");
+}
+
 export function createLogger({ runsDir, night, now = () => new Date() }) {
   const dir = path.join(runsDir, night);
-  const stepsFile = path.join(dir, "steps.jsonl");
+  const stepsFile = stepsPath(runsDir, night);
   const logFile = path.join(dir, "run.log");
 
   function write(entry) {
