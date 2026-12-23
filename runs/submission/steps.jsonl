@@ -1,0 +1,387 @@
+{"ts":"2026-12-22T19:24:00.647Z","kind":"night.started","message":"2026-12-23 cycles=16"}
+{"ts":"2026-12-22T19:24:00.647Z","kind":"cycle.started","cycleId":"2026-12-23#0","message":"fresh run"}
+{"ts":"2026-12-22T19:24:00.650Z","kind":"workflow.step.started","cycleId":"2026-12-23#0","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T19:24:00.652Z","kind":"workflow.step.finished","cycleId":"2026-12-23#0","nodeId":"input","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T19:24:00.653Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T19:24:00.653Z","kind":"workflow.step.started","cycleId":"2026-12-23#0","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T19:24:00.948Z","kind":"workflow.step.finished","cycleId":"2026-12-23#0","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":295}
+{"ts":"2026-12-22T19:24:00.949Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T19:24:00.949Z","kind":"workflow.step.started","cycleId":"2026-12-23#0","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T19:24:00.952Z","kind":"workflow.step.finished","cycleId":"2026-12-23#0","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":3}
+{"ts":"2026-12-22T19:24:00.952Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T19:24:00.952Z","kind":"workflow.step.started","cycleId":"2026-12-23#0","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T19:24:00.955Z","kind":"workflow.step.finished","cycleId":"2026-12-23#0","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":3}
+{"ts":"2026-12-22T19:24:00.956Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T19:24:00.956Z","kind":"workflow.step.started","cycleId":"2026-12-23#0","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T19:24:00.973Z","kind":"workflow.step.finished","cycleId":"2026-12-23#0","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":17}
+{"ts":"2026-12-22T19:24:00.973Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T19:24:00.973Z","kind":"workflow.step.started","cycleId":"2026-12-23#0","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T19:24:00.976Z","kind":"workflow.step.finished","cycleId":"2026-12-23#0","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":3}
+{"ts":"2026-12-22T19:24:00.976Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T19:24:00.977Z","kind":"workflow.step.started","cycleId":"2026-12-23#0","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T19:24:00.977Z","kind":"workflow.step.finished","cycleId":"2026-12-23#0","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T19:24:00.977Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 6 next []"}
+{"ts":"2026-12-22T19:24:00.978Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#0","message":"superstep 6 next []"}
+{"ts":"2026-12-22T19:24:00.978Z","kind":"cycle.finished","cycleId":"2026-12-23#0","message":"supersteps=7"}
+{"ts":"2026-12-22T19:54:00.676Z","kind":"cycle.started","cycleId":"2026-12-23#1","message":"fresh run"}
+{"ts":"2026-12-22T19:54:00.677Z","kind":"workflow.step.started","cycleId":"2026-12-23#1","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T19:54:00.677Z","kind":"workflow.step.finished","cycleId":"2026-12-23#1","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T19:54:00.678Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T19:54:00.678Z","kind":"workflow.step.started","cycleId":"2026-12-23#1","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T19:54:01.617Z","kind":"workflow.step.finished","cycleId":"2026-12-23#1","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":939}
+{"ts":"2026-12-22T19:54:01.618Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T19:54:01.618Z","kind":"workflow.step.started","cycleId":"2026-12-23#1","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T19:54:01.620Z","kind":"workflow.step.finished","cycleId":"2026-12-23#1","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T19:54:01.620Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T19:54:01.620Z","kind":"workflow.step.started","cycleId":"2026-12-23#1","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T19:54:01.622Z","kind":"workflow.step.finished","cycleId":"2026-12-23#1","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T19:54:01.623Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T19:54:01.623Z","kind":"workflow.step.started","cycleId":"2026-12-23#1","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T19:54:01.625Z","kind":"workflow.step.finished","cycleId":"2026-12-23#1","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T19:54:01.625Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T19:54:01.625Z","kind":"workflow.step.started","cycleId":"2026-12-23#1","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T19:54:01.627Z","kind":"workflow.step.finished","cycleId":"2026-12-23#1","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T19:54:01.628Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T19:54:01.628Z","kind":"workflow.step.started","cycleId":"2026-12-23#1","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T19:54:01.628Z","kind":"workflow.step.finished","cycleId":"2026-12-23#1","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T19:54:01.628Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 6 next []"}
+{"ts":"2026-12-22T19:54:01.629Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#1","message":"superstep 6 next []"}
+{"ts":"2026-12-22T19:54:01.629Z","kind":"cycle.finished","cycleId":"2026-12-23#1","message":"supersteps=7"}
+{"ts":"2026-12-22T20:24:00.747Z","kind":"cycle.started","cycleId":"2026-12-23#2","message":"fresh run"}
+{"ts":"2026-12-22T20:24:00.749Z","kind":"workflow.step.started","cycleId":"2026-12-23#2","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T20:24:00.749Z","kind":"workflow.step.finished","cycleId":"2026-12-23#2","nodeId":"input","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T20:24:00.749Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T20:24:00.749Z","kind":"workflow.step.started","cycleId":"2026-12-23#2","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T20:24:01.511Z","kind":"workflow.step.finished","cycleId":"2026-12-23#2","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":762}
+{"ts":"2026-12-22T20:24:01.512Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T20:24:01.512Z","kind":"workflow.step.started","cycleId":"2026-12-23#2","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T20:24:01.514Z","kind":"workflow.step.finished","cycleId":"2026-12-23#2","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T20:24:01.514Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T20:24:01.514Z","kind":"workflow.step.started","cycleId":"2026-12-23#2","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T20:24:01.517Z","kind":"workflow.step.finished","cycleId":"2026-12-23#2","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":3}
+{"ts":"2026-12-22T20:24:01.517Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T20:24:01.518Z","kind":"workflow.step.started","cycleId":"2026-12-23#2","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T20:24:01.519Z","kind":"workflow.step.finished","cycleId":"2026-12-23#2","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T20:24:01.519Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T20:24:01.519Z","kind":"workflow.step.started","cycleId":"2026-12-23#2","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T20:24:01.521Z","kind":"workflow.step.finished","cycleId":"2026-12-23#2","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T20:24:01.522Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T20:24:01.522Z","kind":"workflow.step.started","cycleId":"2026-12-23#2","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T20:24:01.522Z","kind":"workflow.step.finished","cycleId":"2026-12-23#2","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T20:24:01.522Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 6 next []"}
+{"ts":"2026-12-22T20:24:01.522Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#2","message":"superstep 6 next []"}
+{"ts":"2026-12-22T20:24:01.522Z","kind":"cycle.finished","cycleId":"2026-12-23#2","message":"supersteps=7"}
+{"ts":"2026-12-22T20:54:00.732Z","kind":"cycle.started","cycleId":"2026-12-23#3","message":"fresh run"}
+{"ts":"2026-12-22T20:54:00.733Z","kind":"workflow.step.started","cycleId":"2026-12-23#3","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T20:54:00.733Z","kind":"workflow.step.finished","cycleId":"2026-12-23#3","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T20:54:00.734Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T20:54:00.734Z","kind":"workflow.step.started","cycleId":"2026-12-23#3","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T20:54:01.596Z","kind":"workflow.step.finished","cycleId":"2026-12-23#3","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":862}
+{"ts":"2026-12-22T20:54:01.596Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T20:54:01.596Z","kind":"workflow.step.started","cycleId":"2026-12-23#3","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T20:54:01.598Z","kind":"workflow.step.finished","cycleId":"2026-12-23#3","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T20:54:01.598Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T20:54:01.598Z","kind":"workflow.step.started","cycleId":"2026-12-23#3","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T20:54:01.600Z","kind":"workflow.step.finished","cycleId":"2026-12-23#3","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T20:54:01.601Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T20:54:01.601Z","kind":"workflow.step.started","cycleId":"2026-12-23#3","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T20:54:01.602Z","kind":"workflow.step.finished","cycleId":"2026-12-23#3","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T20:54:01.603Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T20:54:01.603Z","kind":"workflow.step.started","cycleId":"2026-12-23#3","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T20:54:01.605Z","kind":"workflow.step.finished","cycleId":"2026-12-23#3","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T20:54:01.605Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T20:54:01.605Z","kind":"workflow.step.started","cycleId":"2026-12-23#3","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T20:54:01.605Z","kind":"workflow.step.finished","cycleId":"2026-12-23#3","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T20:54:01.606Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 6 next []"}
+{"ts":"2026-12-22T20:54:01.606Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#3","message":"superstep 6 next []"}
+{"ts":"2026-12-22T20:54:01.606Z","kind":"cycle.finished","cycleId":"2026-12-23#3","message":"supersteps=7"}
+{"ts":"2026-12-22T21:24:00.670Z","kind":"cycle.started","cycleId":"2026-12-23#4","message":"fresh run"}
+{"ts":"2026-12-22T21:24:00.670Z","kind":"workflow.step.started","cycleId":"2026-12-23#4","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T21:24:00.671Z","kind":"workflow.step.finished","cycleId":"2026-12-23#4","nodeId":"input","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T21:24:00.671Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T21:24:00.671Z","kind":"workflow.step.started","cycleId":"2026-12-23#4","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T21:24:01.438Z","kind":"workflow.step.finished","cycleId":"2026-12-23#4","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":767}
+{"ts":"2026-12-22T21:24:01.439Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T21:24:01.439Z","kind":"workflow.step.started","cycleId":"2026-12-23#4","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T21:24:01.441Z","kind":"workflow.step.finished","cycleId":"2026-12-23#4","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T21:24:01.442Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T21:24:01.442Z","kind":"workflow.step.started","cycleId":"2026-12-23#4","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T21:24:01.443Z","kind":"workflow.step.finished","cycleId":"2026-12-23#4","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T21:24:01.444Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T21:24:01.444Z","kind":"workflow.step.started","cycleId":"2026-12-23#4","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T21:24:01.445Z","kind":"workflow.step.finished","cycleId":"2026-12-23#4","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T21:24:01.446Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T21:24:01.446Z","kind":"workflow.step.started","cycleId":"2026-12-23#4","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T21:24:01.448Z","kind":"workflow.step.finished","cycleId":"2026-12-23#4","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T21:24:01.448Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T21:24:01.448Z","kind":"workflow.step.started","cycleId":"2026-12-23#4","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T21:24:01.448Z","kind":"workflow.step.finished","cycleId":"2026-12-23#4","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T21:24:01.449Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 6 next []"}
+{"ts":"2026-12-22T21:24:01.449Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#4","message":"superstep 6 next []"}
+{"ts":"2026-12-22T21:24:01.449Z","kind":"cycle.finished","cycleId":"2026-12-23#4","message":"supersteps=7"}
+{"ts":"2026-12-22T21:54:00.659Z","kind":"cycle.started","cycleId":"2026-12-23#5","message":"fresh run"}
+{"ts":"2026-12-22T21:54:00.660Z","kind":"workflow.step.started","cycleId":"2026-12-23#5","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T21:54:00.660Z","kind":"workflow.step.finished","cycleId":"2026-12-23#5","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T21:54:00.660Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T21:54:00.660Z","kind":"workflow.step.started","cycleId":"2026-12-23#5","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T21:54:01.415Z","kind":"workflow.step.finished","cycleId":"2026-12-23#5","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":755}
+{"ts":"2026-12-22T21:54:01.415Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T21:54:01.415Z","kind":"workflow.step.started","cycleId":"2026-12-23#5","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T21:54:01.417Z","kind":"workflow.step.finished","cycleId":"2026-12-23#5","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T21:54:01.418Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T21:54:01.418Z","kind":"workflow.step.started","cycleId":"2026-12-23#5","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T21:54:01.419Z","kind":"workflow.step.finished","cycleId":"2026-12-23#5","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T21:54:01.420Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T21:54:01.420Z","kind":"workflow.step.started","cycleId":"2026-12-23#5","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T21:54:01.421Z","kind":"workflow.step.finished","cycleId":"2026-12-23#5","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T21:54:01.421Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T21:54:01.421Z","kind":"workflow.step.started","cycleId":"2026-12-23#5","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T21:54:01.423Z","kind":"workflow.step.finished","cycleId":"2026-12-23#5","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T21:54:01.423Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T21:54:01.424Z","kind":"workflow.step.started","cycleId":"2026-12-23#5","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T21:54:01.424Z","kind":"workflow.step.finished","cycleId":"2026-12-23#5","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T21:54:01.424Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 6 next []"}
+{"ts":"2026-12-22T21:54:01.424Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#5","message":"superstep 6 next []"}
+{"ts":"2026-12-22T21:54:01.424Z","kind":"cycle.finished","cycleId":"2026-12-23#5","message":"supersteps=7"}
+{"ts":"2026-12-22T22:24:00.746Z","kind":"cycle.started","cycleId":"2026-12-23#6","message":"fresh run"}
+{"ts":"2026-12-22T22:24:00.746Z","kind":"workflow.step.started","cycleId":"2026-12-23#6","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T22:24:00.747Z","kind":"workflow.step.finished","cycleId":"2026-12-23#6","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T22:24:00.747Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T22:24:00.747Z","kind":"workflow.step.started","cycleId":"2026-12-23#6","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T22:24:01.045Z","kind":"workflow.step.finished","cycleId":"2026-12-23#6","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":298}
+{"ts":"2026-12-22T22:24:01.045Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T22:24:01.045Z","kind":"workflow.step.started","cycleId":"2026-12-23#6","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T22:24:01.047Z","kind":"workflow.step.finished","cycleId":"2026-12-23#6","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T22:24:01.047Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T22:24:01.047Z","kind":"workflow.step.started","cycleId":"2026-12-23#6","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T22:24:01.049Z","kind":"workflow.step.finished","cycleId":"2026-12-23#6","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T22:24:01.050Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T22:24:01.050Z","kind":"workflow.step.started","cycleId":"2026-12-23#6","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T22:24:01.051Z","kind":"workflow.step.finished","cycleId":"2026-12-23#6","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T22:24:01.051Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T22:24:01.052Z","kind":"workflow.step.started","cycleId":"2026-12-23#6","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T22:24:01.053Z","kind":"workflow.step.finished","cycleId":"2026-12-23#6","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T22:24:01.053Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T22:24:01.053Z","kind":"workflow.step.started","cycleId":"2026-12-23#6","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T22:24:01.054Z","kind":"workflow.step.finished","cycleId":"2026-12-23#6","nodeId":"final","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T22:24:01.054Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 6 next []"}
+{"ts":"2026-12-22T22:24:01.054Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#6","message":"superstep 6 next []"}
+{"ts":"2026-12-22T22:24:01.054Z","kind":"cycle.finished","cycleId":"2026-12-23#6","message":"supersteps=7"}
+{"ts":"2026-12-22T22:54:00.711Z","kind":"cycle.started","cycleId":"2026-12-23#7","message":"fresh run"}
+{"ts":"2026-12-22T22:54:00.711Z","kind":"workflow.step.started","cycleId":"2026-12-23#7","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T22:54:00.711Z","kind":"workflow.step.finished","cycleId":"2026-12-23#7","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T22:54:00.711Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T22:54:00.712Z","kind":"workflow.step.started","cycleId":"2026-12-23#7","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T22:54:01.493Z","kind":"workflow.step.finished","cycleId":"2026-12-23#7","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":782}
+{"ts":"2026-12-22T22:54:01.493Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T22:54:01.493Z","kind":"workflow.step.started","cycleId":"2026-12-23#7","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T22:54:01.495Z","kind":"workflow.step.finished","cycleId":"2026-12-23#7","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T22:54:01.495Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T22:54:01.495Z","kind":"workflow.step.started","cycleId":"2026-12-23#7","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T22:54:01.497Z","kind":"workflow.step.finished","cycleId":"2026-12-23#7","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T22:54:01.497Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T22:54:01.498Z","kind":"workflow.step.started","cycleId":"2026-12-23#7","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T22:54:01.500Z","kind":"workflow.step.finished","cycleId":"2026-12-23#7","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":3}
+{"ts":"2026-12-22T22:54:01.501Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T22:54:01.501Z","kind":"workflow.step.started","cycleId":"2026-12-23#7","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T22:54:01.502Z","kind":"workflow.step.finished","cycleId":"2026-12-23#7","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T22:54:01.502Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T22:54:01.502Z","kind":"workflow.step.started","cycleId":"2026-12-23#7","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T22:54:01.503Z","kind":"workflow.step.finished","cycleId":"2026-12-23#7","nodeId":"final","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T22:54:01.503Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 6 next []"}
+{"ts":"2026-12-22T22:54:01.503Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#7","message":"superstep 6 next []"}
+{"ts":"2026-12-22T22:54:01.504Z","kind":"cycle.finished","cycleId":"2026-12-23#7","message":"supersteps=7"}
+{"ts":"2026-12-22T23:24:00.693Z","kind":"cycle.started","cycleId":"2026-12-23#8","message":"fresh run"}
+{"ts":"2026-12-22T23:24:00.693Z","kind":"workflow.step.started","cycleId":"2026-12-23#8","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T23:24:00.694Z","kind":"workflow.step.finished","cycleId":"2026-12-23#8","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T23:24:00.694Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T23:24:00.694Z","kind":"workflow.step.started","cycleId":"2026-12-23#8","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T23:24:01.236Z","kind":"workflow.step.finished","cycleId":"2026-12-23#8","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":542}
+{"ts":"2026-12-22T23:24:01.236Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T23:24:01.236Z","kind":"workflow.step.started","cycleId":"2026-12-23#8","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T23:24:01.238Z","kind":"workflow.step.finished","cycleId":"2026-12-23#8","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T23:24:01.238Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T23:24:01.238Z","kind":"workflow.step.started","cycleId":"2026-12-23#8","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T23:24:01.239Z","kind":"workflow.step.finished","cycleId":"2026-12-23#8","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T23:24:01.240Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T23:24:01.240Z","kind":"workflow.step.started","cycleId":"2026-12-23#8","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T23:24:01.242Z","kind":"workflow.step.finished","cycleId":"2026-12-23#8","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T23:24:01.243Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T23:24:01.243Z","kind":"workflow.step.started","cycleId":"2026-12-23#8","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T23:24:01.244Z","kind":"workflow.step.finished","cycleId":"2026-12-23#8","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T23:24:01.245Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T23:24:01.245Z","kind":"workflow.step.started","cycleId":"2026-12-23#8","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T23:24:01.245Z","kind":"workflow.step.finished","cycleId":"2026-12-23#8","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-22T23:24:01.245Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 6 next []"}
+{"ts":"2026-12-22T23:24:01.246Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#8","message":"superstep 6 next []"}
+{"ts":"2026-12-22T23:24:01.246Z","kind":"cycle.finished","cycleId":"2026-12-23#8","message":"supersteps=7"}
+{"ts":"2026-12-22T23:54:00.747Z","kind":"cycle.started","cycleId":"2026-12-23#9","message":"fresh run"}
+{"ts":"2026-12-22T23:54:00.747Z","kind":"workflow.step.started","cycleId":"2026-12-23#9","nodeId":"input","status":"started"}
+{"ts":"2026-12-22T23:54:00.748Z","kind":"workflow.step.finished","cycleId":"2026-12-23#9","nodeId":"input","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T23:54:00.748Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-22T23:54:00.748Z","kind":"workflow.step.started","cycleId":"2026-12-23#9","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-22T23:54:01.264Z","kind":"workflow.step.finished","cycleId":"2026-12-23#9","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":516}
+{"ts":"2026-12-22T23:54:01.264Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-22T23:54:01.264Z","kind":"workflow.step.started","cycleId":"2026-12-23#9","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-22T23:54:01.266Z","kind":"workflow.step.finished","cycleId":"2026-12-23#9","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T23:54:01.266Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-22T23:54:01.266Z","kind":"workflow.step.started","cycleId":"2026-12-23#9","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-22T23:54:01.269Z","kind":"workflow.step.finished","cycleId":"2026-12-23#9","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":3}
+{"ts":"2026-12-22T23:54:01.269Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-22T23:54:01.269Z","kind":"workflow.step.started","cycleId":"2026-12-23#9","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-22T23:54:01.271Z","kind":"workflow.step.finished","cycleId":"2026-12-23#9","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T23:54:01.271Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-22T23:54:01.271Z","kind":"workflow.step.started","cycleId":"2026-12-23#9","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-22T23:54:01.273Z","kind":"workflow.step.finished","cycleId":"2026-12-23#9","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-22T23:54:01.273Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 5 next [final]"}
+{"ts":"2026-12-22T23:54:01.273Z","kind":"workflow.step.started","cycleId":"2026-12-23#9","nodeId":"final","status":"started"}
+{"ts":"2026-12-22T23:54:01.274Z","kind":"workflow.step.finished","cycleId":"2026-12-23#9","nodeId":"final","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-22T23:54:01.274Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 6 next []"}
+{"ts":"2026-12-22T23:54:01.274Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#9","message":"superstep 6 next []"}
+{"ts":"2026-12-22T23:54:01.275Z","kind":"cycle.finished","cycleId":"2026-12-23#9","message":"supersteps=7"}
+{"ts":"2026-12-23T00:24:00.748Z","kind":"cycle.started","cycleId":"2026-12-23#10","message":"fresh run"}
+{"ts":"2026-12-23T00:24:00.749Z","kind":"workflow.step.started","cycleId":"2026-12-23#10","nodeId":"input","status":"started"}
+{"ts":"2026-12-23T00:24:00.749Z","kind":"workflow.step.finished","cycleId":"2026-12-23#10","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T00:24:00.749Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-23T00:24:00.749Z","kind":"workflow.step.started","cycleId":"2026-12-23#10","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-23T00:24:01.648Z","kind":"workflow.step.finished","cycleId":"2026-12-23#10","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":899}
+{"ts":"2026-12-23T00:24:01.648Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-23T00:24:01.648Z","kind":"workflow.step.started","cycleId":"2026-12-23#10","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-23T00:24:01.650Z","kind":"workflow.step.finished","cycleId":"2026-12-23#10","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T00:24:01.650Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-23T00:24:01.650Z","kind":"workflow.step.started","cycleId":"2026-12-23#10","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-23T00:24:01.652Z","kind":"workflow.step.finished","cycleId":"2026-12-23#10","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T00:24:01.652Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-23T00:24:01.652Z","kind":"workflow.step.started","cycleId":"2026-12-23#10","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-23T00:24:01.653Z","kind":"workflow.step.finished","cycleId":"2026-12-23#10","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T00:24:01.654Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-23T00:24:01.654Z","kind":"workflow.step.started","cycleId":"2026-12-23#10","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-23T00:24:01.655Z","kind":"workflow.step.finished","cycleId":"2026-12-23#10","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T00:24:01.655Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 5 next [final]"}
+{"ts":"2026-12-23T00:24:01.655Z","kind":"workflow.step.started","cycleId":"2026-12-23#10","nodeId":"final","status":"started"}
+{"ts":"2026-12-23T00:24:01.656Z","kind":"workflow.step.finished","cycleId":"2026-12-23#10","nodeId":"final","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T00:24:01.656Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 6 next []"}
+{"ts":"2026-12-23T00:24:01.656Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#10","message":"superstep 6 next []"}
+{"ts":"2026-12-23T00:24:01.656Z","kind":"cycle.finished","cycleId":"2026-12-23#10","message":"supersteps=7"}
+{"ts":"2026-12-23T00:54:00.732Z","kind":"cycle.started","cycleId":"2026-12-23#11","message":"fresh run"}
+{"ts":"2026-12-23T00:54:00.732Z","kind":"workflow.step.started","cycleId":"2026-12-23#11","nodeId":"input","status":"started"}
+{"ts":"2026-12-23T00:54:00.732Z","kind":"workflow.step.finished","cycleId":"2026-12-23#11","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T00:54:00.733Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-23T00:54:00.733Z","kind":"workflow.step.started","cycleId":"2026-12-23#11","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-23T00:54:01.299Z","kind":"workflow.step.finished","cycleId":"2026-12-23#11","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":566}
+{"ts":"2026-12-23T00:54:01.300Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-23T00:54:01.300Z","kind":"workflow.step.started","cycleId":"2026-12-23#11","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-23T00:54:01.301Z","kind":"workflow.step.finished","cycleId":"2026-12-23#11","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T00:54:01.302Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-23T00:54:01.302Z","kind":"workflow.step.started","cycleId":"2026-12-23#11","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-23T00:54:01.303Z","kind":"workflow.step.finished","cycleId":"2026-12-23#11","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T00:54:01.304Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-23T00:54:01.304Z","kind":"workflow.step.started","cycleId":"2026-12-23#11","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-23T00:54:01.305Z","kind":"workflow.step.finished","cycleId":"2026-12-23#11","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T00:54:01.305Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-23T00:54:01.305Z","kind":"workflow.step.started","cycleId":"2026-12-23#11","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-23T00:54:01.307Z","kind":"workflow.step.finished","cycleId":"2026-12-23#11","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T00:54:01.307Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 5 next [final]"}
+{"ts":"2026-12-23T00:54:01.307Z","kind":"workflow.step.started","cycleId":"2026-12-23#11","nodeId":"final","status":"started"}
+{"ts":"2026-12-23T00:54:01.307Z","kind":"workflow.step.finished","cycleId":"2026-12-23#11","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T00:54:01.307Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 6 next []"}
+{"ts":"2026-12-23T00:54:01.308Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#11","message":"superstep 6 next []"}
+{"ts":"2026-12-23T00:54:01.308Z","kind":"cycle.finished","cycleId":"2026-12-23#11","message":"supersteps=7"}
+{"ts":"2026-12-23T01:24:00.729Z","kind":"cycle.started","cycleId":"2026-12-23#12","message":"fresh run"}
+{"ts":"2026-12-23T01:24:00.730Z","kind":"workflow.step.started","cycleId":"2026-12-23#12","nodeId":"input","status":"started"}
+{"ts":"2026-12-23T01:24:00.730Z","kind":"workflow.step.finished","cycleId":"2026-12-23#12","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T01:24:00.730Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-23T01:24:00.730Z","kind":"workflow.step.started","cycleId":"2026-12-23#12","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-23T01:24:01.015Z","kind":"workflow.step.finished","cycleId":"2026-12-23#12","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":285}
+{"ts":"2026-12-23T01:24:01.016Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-23T01:24:01.016Z","kind":"workflow.step.started","cycleId":"2026-12-23#12","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-23T01:24:01.018Z","kind":"workflow.step.finished","cycleId":"2026-12-23#12","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T01:24:01.018Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-23T01:24:01.018Z","kind":"workflow.step.started","cycleId":"2026-12-23#12","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-23T01:24:01.019Z","kind":"workflow.step.finished","cycleId":"2026-12-23#12","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T01:24:01.020Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-23T01:24:01.020Z","kind":"workflow.step.started","cycleId":"2026-12-23#12","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-23T01:24:01.021Z","kind":"workflow.step.finished","cycleId":"2026-12-23#12","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T01:24:01.022Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-23T01:24:01.022Z","kind":"workflow.step.started","cycleId":"2026-12-23#12","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-23T01:24:01.024Z","kind":"workflow.step.finished","cycleId":"2026-12-23#12","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T01:24:01.024Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 5 next [final]"}
+{"ts":"2026-12-23T01:24:01.024Z","kind":"workflow.step.started","cycleId":"2026-12-23#12","nodeId":"final","status":"started"}
+{"ts":"2026-12-23T01:24:01.024Z","kind":"workflow.step.finished","cycleId":"2026-12-23#12","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T01:24:01.025Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 6 next []"}
+{"ts":"2026-12-23T01:24:01.025Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#12","message":"superstep 6 next []"}
+{"ts":"2026-12-23T01:24:01.025Z","kind":"cycle.finished","cycleId":"2026-12-23#12","message":"supersteps=7"}
+{"ts":"2026-12-23T01:54:00.748Z","kind":"cycle.started","cycleId":"2026-12-23#13","message":"fresh run"}
+{"ts":"2026-12-23T01:54:00.748Z","kind":"workflow.step.started","cycleId":"2026-12-23#13","nodeId":"input","status":"started"}
+{"ts":"2026-12-23T01:54:00.749Z","kind":"workflow.step.finished","cycleId":"2026-12-23#13","nodeId":"input","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T01:54:00.749Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-23T01:54:00.749Z","kind":"workflow.step.started","cycleId":"2026-12-23#13","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-23T01:54:01.020Z","kind":"workflow.step.finished","cycleId":"2026-12-23#13","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":271}
+{"ts":"2026-12-23T01:54:01.020Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-23T01:54:01.020Z","kind":"workflow.step.started","cycleId":"2026-12-23#13","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-23T01:54:01.022Z","kind":"workflow.step.finished","cycleId":"2026-12-23#13","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T01:54:01.022Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-23T01:54:01.022Z","kind":"workflow.step.started","cycleId":"2026-12-23#13","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-23T01:54:01.024Z","kind":"workflow.step.finished","cycleId":"2026-12-23#13","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T01:54:01.024Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-23T01:54:01.024Z","kind":"workflow.step.started","cycleId":"2026-12-23#13","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-23T01:54:01.025Z","kind":"workflow.step.finished","cycleId":"2026-12-23#13","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T01:54:01.026Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-23T01:54:01.026Z","kind":"workflow.step.started","cycleId":"2026-12-23#13","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-23T01:54:01.027Z","kind":"workflow.step.finished","cycleId":"2026-12-23#13","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T01:54:01.028Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 5 next [final]"}
+{"ts":"2026-12-23T01:54:01.028Z","kind":"workflow.step.started","cycleId":"2026-12-23#13","nodeId":"final","status":"started"}
+{"ts":"2026-12-23T01:54:01.028Z","kind":"workflow.step.finished","cycleId":"2026-12-23#13","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T01:54:01.028Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 6 next []"}
+{"ts":"2026-12-23T01:54:01.028Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#13","message":"superstep 6 next []"}
+{"ts":"2026-12-23T01:54:01.029Z","kind":"cycle.finished","cycleId":"2026-12-23#13","message":"supersteps=7"}
+{"ts":"2026-12-23T02:24:00.735Z","kind":"cycle.started","cycleId":"2026-12-23#14","message":"fresh run"}
+{"ts":"2026-12-23T02:24:00.736Z","kind":"workflow.step.started","cycleId":"2026-12-23#14","nodeId":"input","status":"started"}
+{"ts":"2026-12-23T02:24:00.736Z","kind":"workflow.step.finished","cycleId":"2026-12-23#14","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T02:24:00.737Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-23T02:24:00.737Z","kind":"workflow.step.started","cycleId":"2026-12-23#14","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-23T02:24:01.753Z","kind":"workflow.step.finished","cycleId":"2026-12-23#14","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":1016}
+{"ts":"2026-12-23T02:24:01.753Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-23T02:24:01.753Z","kind":"workflow.step.started","cycleId":"2026-12-23#14","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-23T02:24:01.755Z","kind":"workflow.step.finished","cycleId":"2026-12-23#14","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T02:24:01.756Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-23T02:24:01.756Z","kind":"workflow.step.started","cycleId":"2026-12-23#14","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-23T02:24:01.757Z","kind":"workflow.step.finished","cycleId":"2026-12-23#14","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T02:24:01.758Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-23T02:24:01.758Z","kind":"workflow.step.started","cycleId":"2026-12-23#14","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-23T02:24:01.758Z","kind":"workflow.step.finished","cycleId":"2026-12-23#14","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T02:24:01.759Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-23T02:24:01.759Z","kind":"workflow.step.started","cycleId":"2026-12-23#14","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-23T02:24:01.761Z","kind":"workflow.step.finished","cycleId":"2026-12-23#14","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T02:24:01.761Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 5 next [final]"}
+{"ts":"2026-12-23T02:24:01.761Z","kind":"workflow.step.started","cycleId":"2026-12-23#14","nodeId":"final","status":"started"}
+{"ts":"2026-12-23T02:24:01.761Z","kind":"workflow.step.finished","cycleId":"2026-12-23#14","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T02:24:01.761Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 6 next []"}
+{"ts":"2026-12-23T02:24:01.762Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#14","message":"superstep 6 next []"}
+{"ts":"2026-12-23T02:24:01.762Z","kind":"cycle.finished","cycleId":"2026-12-23#14","message":"supersteps=7"}
+{"ts":"2026-12-23T02:54:00.718Z","kind":"cycle.started","cycleId":"2026-12-23#15","message":"fresh run"}
+{"ts":"2026-12-23T02:54:00.719Z","kind":"workflow.step.started","cycleId":"2026-12-23#15","nodeId":"input","status":"started"}
+{"ts":"2026-12-23T02:54:00.719Z","kind":"workflow.step.finished","cycleId":"2026-12-23#15","nodeId":"input","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T02:54:00.719Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 0 next [fetch_markets]"}
+{"ts":"2026-12-23T02:54:00.719Z","kind":"workflow.step.started","cycleId":"2026-12-23#15","nodeId":"fetch_markets","status":"started"}
+{"ts":"2026-12-23T02:54:00.993Z","kind":"workflow.step.finished","cycleId":"2026-12-23#15","nodeId":"fetch_markets","status":"succeeded","attempt":1,"durationMs":274}
+{"ts":"2026-12-23T02:54:00.994Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 1 next [save_snapshot]"}
+{"ts":"2026-12-23T02:54:00.994Z","kind":"workflow.step.started","cycleId":"2026-12-23#15","nodeId":"save_snapshot","status":"started"}
+{"ts":"2026-12-23T02:54:00.996Z","kind":"workflow.step.finished","cycleId":"2026-12-23#15","nodeId":"save_snapshot","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T02:54:00.996Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 2 next [score_risk]"}
+{"ts":"2026-12-23T02:54:00.996Z","kind":"workflow.step.started","cycleId":"2026-12-23#15","nodeId":"score_risk","status":"started"}
+{"ts":"2026-12-23T02:54:00.998Z","kind":"workflow.step.finished","cycleId":"2026-12-23#15","nodeId":"score_risk","status":"succeeded","attempt":1,"durationMs":2}
+{"ts":"2026-12-23T02:54:00.998Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 3 next [analyst]"}
+{"ts":"2026-12-23T02:54:00.998Z","kind":"workflow.step.started","cycleId":"2026-12-23#15","nodeId":"analyst","status":"started"}
+{"ts":"2026-12-23T02:54:00.999Z","kind":"workflow.step.finished","cycleId":"2026-12-23#15","nodeId":"analyst","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T02:54:01.000Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 4 next [append_findings]"}
+{"ts":"2026-12-23T02:54:01.000Z","kind":"workflow.step.started","cycleId":"2026-12-23#15","nodeId":"append_findings","status":"started"}
+{"ts":"2026-12-23T02:54:01.001Z","kind":"workflow.step.finished","cycleId":"2026-12-23#15","nodeId":"append_findings","status":"succeeded","attempt":1,"durationMs":1}
+{"ts":"2026-12-23T02:54:01.002Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 5 next [final]"}
+{"ts":"2026-12-23T02:54:01.002Z","kind":"workflow.step.started","cycleId":"2026-12-23#15","nodeId":"final","status":"started"}
+{"ts":"2026-12-23T02:54:01.002Z","kind":"workflow.step.finished","cycleId":"2026-12-23#15","nodeId":"final","status":"succeeded","attempt":1,"durationMs":0}
+{"ts":"2026-12-23T02:54:01.002Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 6 next []"}
+{"ts":"2026-12-23T02:54:01.002Z","kind":"workflow.checkpointed","cycleId":"2026-12-23#15","message":"superstep 6 next []"}
+{"ts":"2026-12-23T02:54:01.003Z","kind":"cycle.finished","cycleId":"2026-12-23#15","message":"supersteps=7"}
+{"ts":"2026-12-23T02:54:01.067Z","kind":"report.written","message":"/home/hamid/nightshift/night-watch/runs/2026-12-23/morning-report.md"}
+{"ts":"2026-12-23T02:54:01.067Z","kind":"night.finished","message":"2026-12-23 morning report written"}

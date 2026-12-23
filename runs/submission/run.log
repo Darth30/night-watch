@@ -1,0 +1,387 @@
+2026-12-22T19:24:00.647Z night.started 2026-12-23 cycles=16
+2026-12-22T19:24:00.647Z cycle.started cycleId=2026-12-23#0 fresh run
+2026-12-22T19:24:00.650Z workflow.step.started cycleId=2026-12-23#0 nodeId=input status=started
+2026-12-22T19:24:00.652Z workflow.step.finished cycleId=2026-12-23#0 nodeId=input status=succeeded attempt=1 durationMs=2
+2026-12-22T19:24:00.653Z workflow.checkpointed cycleId=2026-12-23#0 superstep 0 next [fetch_markets]
+2026-12-22T19:24:00.653Z workflow.step.started cycleId=2026-12-23#0 nodeId=fetch_markets status=started
+2026-12-22T19:24:00.948Z workflow.step.finished cycleId=2026-12-23#0 nodeId=fetch_markets status=succeeded attempt=1 durationMs=295
+2026-12-22T19:24:00.949Z workflow.checkpointed cycleId=2026-12-23#0 superstep 1 next [save_snapshot]
+2026-12-22T19:24:00.949Z workflow.step.started cycleId=2026-12-23#0 nodeId=save_snapshot status=started
+2026-12-22T19:24:00.952Z workflow.step.finished cycleId=2026-12-23#0 nodeId=save_snapshot status=succeeded attempt=1 durationMs=3
+2026-12-22T19:24:00.952Z workflow.checkpointed cycleId=2026-12-23#0 superstep 2 next [score_risk]
+2026-12-22T19:24:00.952Z workflow.step.started cycleId=2026-12-23#0 nodeId=score_risk status=started
+2026-12-22T19:24:00.955Z workflow.step.finished cycleId=2026-12-23#0 nodeId=score_risk status=succeeded attempt=1 durationMs=3
+2026-12-22T19:24:00.956Z workflow.checkpointed cycleId=2026-12-23#0 superstep 3 next [analyst]
+2026-12-22T19:24:00.956Z workflow.step.started cycleId=2026-12-23#0 nodeId=analyst status=started
+2026-12-22T19:24:00.973Z workflow.step.finished cycleId=2026-12-23#0 nodeId=analyst status=succeeded attempt=1 durationMs=17
+2026-12-22T19:24:00.973Z workflow.checkpointed cycleId=2026-12-23#0 superstep 4 next [append_findings]
+2026-12-22T19:24:00.973Z workflow.step.started cycleId=2026-12-23#0 nodeId=append_findings status=started
+2026-12-22T19:24:00.976Z workflow.step.finished cycleId=2026-12-23#0 nodeId=append_findings status=succeeded attempt=1 durationMs=3
+2026-12-22T19:24:00.976Z workflow.checkpointed cycleId=2026-12-23#0 superstep 5 next [final]
+2026-12-22T19:24:00.977Z workflow.step.started cycleId=2026-12-23#0 nodeId=final status=started
+2026-12-22T19:24:00.977Z workflow.step.finished cycleId=2026-12-23#0 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-22T19:24:00.977Z workflow.checkpointed cycleId=2026-12-23#0 superstep 6 next []
+2026-12-22T19:24:00.978Z workflow.checkpointed cycleId=2026-12-23#0 superstep 6 next []
+2026-12-22T19:24:00.978Z cycle.finished cycleId=2026-12-23#0 supersteps=7
+2026-12-22T19:54:00.676Z cycle.started cycleId=2026-12-23#1 fresh run
+2026-12-22T19:54:00.677Z workflow.step.started cycleId=2026-12-23#1 nodeId=input status=started
+2026-12-22T19:54:00.677Z workflow.step.finished cycleId=2026-12-23#1 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-22T19:54:00.678Z workflow.checkpointed cycleId=2026-12-23#1 superstep 0 next [fetch_markets]
+2026-12-22T19:54:00.678Z workflow.step.started cycleId=2026-12-23#1 nodeId=fetch_markets status=started
+2026-12-22T19:54:01.617Z workflow.step.finished cycleId=2026-12-23#1 nodeId=fetch_markets status=succeeded attempt=1 durationMs=939
+2026-12-22T19:54:01.618Z workflow.checkpointed cycleId=2026-12-23#1 superstep 1 next [save_snapshot]
+2026-12-22T19:54:01.618Z workflow.step.started cycleId=2026-12-23#1 nodeId=save_snapshot status=started
+2026-12-22T19:54:01.620Z workflow.step.finished cycleId=2026-12-23#1 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T19:54:01.620Z workflow.checkpointed cycleId=2026-12-23#1 superstep 2 next [score_risk]
+2026-12-22T19:54:01.620Z workflow.step.started cycleId=2026-12-23#1 nodeId=score_risk status=started
+2026-12-22T19:54:01.622Z workflow.step.finished cycleId=2026-12-23#1 nodeId=score_risk status=succeeded attempt=1 durationMs=2
+2026-12-22T19:54:01.623Z workflow.checkpointed cycleId=2026-12-23#1 superstep 3 next [analyst]
+2026-12-22T19:54:01.623Z workflow.step.started cycleId=2026-12-23#1 nodeId=analyst status=started
+2026-12-22T19:54:01.625Z workflow.step.finished cycleId=2026-12-23#1 nodeId=analyst status=succeeded attempt=1 durationMs=2
+2026-12-22T19:54:01.625Z workflow.checkpointed cycleId=2026-12-23#1 superstep 4 next [append_findings]
+2026-12-22T19:54:01.625Z workflow.step.started cycleId=2026-12-23#1 nodeId=append_findings status=started
+2026-12-22T19:54:01.627Z workflow.step.finished cycleId=2026-12-23#1 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-22T19:54:01.628Z workflow.checkpointed cycleId=2026-12-23#1 superstep 5 next [final]
+2026-12-22T19:54:01.628Z workflow.step.started cycleId=2026-12-23#1 nodeId=final status=started
+2026-12-22T19:54:01.628Z workflow.step.finished cycleId=2026-12-23#1 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-22T19:54:01.628Z workflow.checkpointed cycleId=2026-12-23#1 superstep 6 next []
+2026-12-22T19:54:01.629Z workflow.checkpointed cycleId=2026-12-23#1 superstep 6 next []
+2026-12-22T19:54:01.629Z cycle.finished cycleId=2026-12-23#1 supersteps=7
+2026-12-22T20:24:00.747Z cycle.started cycleId=2026-12-23#2 fresh run
+2026-12-22T20:24:00.749Z workflow.step.started cycleId=2026-12-23#2 nodeId=input status=started
+2026-12-22T20:24:00.749Z workflow.step.finished cycleId=2026-12-23#2 nodeId=input status=succeeded attempt=1 durationMs=1
+2026-12-22T20:24:00.749Z workflow.checkpointed cycleId=2026-12-23#2 superstep 0 next [fetch_markets]
+2026-12-22T20:24:00.749Z workflow.step.started cycleId=2026-12-23#2 nodeId=fetch_markets status=started
+2026-12-22T20:24:01.511Z workflow.step.finished cycleId=2026-12-23#2 nodeId=fetch_markets status=succeeded attempt=1 durationMs=762
+2026-12-22T20:24:01.512Z workflow.checkpointed cycleId=2026-12-23#2 superstep 1 next [save_snapshot]
+2026-12-22T20:24:01.512Z workflow.step.started cycleId=2026-12-23#2 nodeId=save_snapshot status=started
+2026-12-22T20:24:01.514Z workflow.step.finished cycleId=2026-12-23#2 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T20:24:01.514Z workflow.checkpointed cycleId=2026-12-23#2 superstep 2 next [score_risk]
+2026-12-22T20:24:01.514Z workflow.step.started cycleId=2026-12-23#2 nodeId=score_risk status=started
+2026-12-22T20:24:01.517Z workflow.step.finished cycleId=2026-12-23#2 nodeId=score_risk status=succeeded attempt=1 durationMs=3
+2026-12-22T20:24:01.517Z workflow.checkpointed cycleId=2026-12-23#2 superstep 3 next [analyst]
+2026-12-22T20:24:01.518Z workflow.step.started cycleId=2026-12-23#2 nodeId=analyst status=started
+2026-12-22T20:24:01.519Z workflow.step.finished cycleId=2026-12-23#2 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-22T20:24:01.519Z workflow.checkpointed cycleId=2026-12-23#2 superstep 4 next [append_findings]
+2026-12-22T20:24:01.519Z workflow.step.started cycleId=2026-12-23#2 nodeId=append_findings status=started
+2026-12-22T20:24:01.521Z workflow.step.finished cycleId=2026-12-23#2 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-22T20:24:01.522Z workflow.checkpointed cycleId=2026-12-23#2 superstep 5 next [final]
+2026-12-22T20:24:01.522Z workflow.step.started cycleId=2026-12-23#2 nodeId=final status=started
+2026-12-22T20:24:01.522Z workflow.step.finished cycleId=2026-12-23#2 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-22T20:24:01.522Z workflow.checkpointed cycleId=2026-12-23#2 superstep 6 next []
+2026-12-22T20:24:01.522Z workflow.checkpointed cycleId=2026-12-23#2 superstep 6 next []
+2026-12-22T20:24:01.522Z cycle.finished cycleId=2026-12-23#2 supersteps=7
+2026-12-22T20:54:00.732Z cycle.started cycleId=2026-12-23#3 fresh run
+2026-12-22T20:54:00.733Z workflow.step.started cycleId=2026-12-23#3 nodeId=input status=started
+2026-12-22T20:54:00.733Z workflow.step.finished cycleId=2026-12-23#3 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-22T20:54:00.734Z workflow.checkpointed cycleId=2026-12-23#3 superstep 0 next [fetch_markets]
+2026-12-22T20:54:00.734Z workflow.step.started cycleId=2026-12-23#3 nodeId=fetch_markets status=started
+2026-12-22T20:54:01.596Z workflow.step.finished cycleId=2026-12-23#3 nodeId=fetch_markets status=succeeded attempt=1 durationMs=862
+2026-12-22T20:54:01.596Z workflow.checkpointed cycleId=2026-12-23#3 superstep 1 next [save_snapshot]
+2026-12-22T20:54:01.596Z workflow.step.started cycleId=2026-12-23#3 nodeId=save_snapshot status=started
+2026-12-22T20:54:01.598Z workflow.step.finished cycleId=2026-12-23#3 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T20:54:01.598Z workflow.checkpointed cycleId=2026-12-23#3 superstep 2 next [score_risk]
+2026-12-22T20:54:01.598Z workflow.step.started cycleId=2026-12-23#3 nodeId=score_risk status=started
+2026-12-22T20:54:01.600Z workflow.step.finished cycleId=2026-12-23#3 nodeId=score_risk status=succeeded attempt=1 durationMs=2
+2026-12-22T20:54:01.601Z workflow.checkpointed cycleId=2026-12-23#3 superstep 3 next [analyst]
+2026-12-22T20:54:01.601Z workflow.step.started cycleId=2026-12-23#3 nodeId=analyst status=started
+2026-12-22T20:54:01.602Z workflow.step.finished cycleId=2026-12-23#3 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-22T20:54:01.603Z workflow.checkpointed cycleId=2026-12-23#3 superstep 4 next [append_findings]
+2026-12-22T20:54:01.603Z workflow.step.started cycleId=2026-12-23#3 nodeId=append_findings status=started
+2026-12-22T20:54:01.605Z workflow.step.finished cycleId=2026-12-23#3 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-22T20:54:01.605Z workflow.checkpointed cycleId=2026-12-23#3 superstep 5 next [final]
+2026-12-22T20:54:01.605Z workflow.step.started cycleId=2026-12-23#3 nodeId=final status=started
+2026-12-22T20:54:01.605Z workflow.step.finished cycleId=2026-12-23#3 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-22T20:54:01.606Z workflow.checkpointed cycleId=2026-12-23#3 superstep 6 next []
+2026-12-22T20:54:01.606Z workflow.checkpointed cycleId=2026-12-23#3 superstep 6 next []
+2026-12-22T20:54:01.606Z cycle.finished cycleId=2026-12-23#3 supersteps=7
+2026-12-22T21:24:00.670Z cycle.started cycleId=2026-12-23#4 fresh run
+2026-12-22T21:24:00.670Z workflow.step.started cycleId=2026-12-23#4 nodeId=input status=started
+2026-12-22T21:24:00.671Z workflow.step.finished cycleId=2026-12-23#4 nodeId=input status=succeeded attempt=1 durationMs=1
+2026-12-22T21:24:00.671Z workflow.checkpointed cycleId=2026-12-23#4 superstep 0 next [fetch_markets]
+2026-12-22T21:24:00.671Z workflow.step.started cycleId=2026-12-23#4 nodeId=fetch_markets status=started
+2026-12-22T21:24:01.438Z workflow.step.finished cycleId=2026-12-23#4 nodeId=fetch_markets status=succeeded attempt=1 durationMs=767
+2026-12-22T21:24:01.439Z workflow.checkpointed cycleId=2026-12-23#4 superstep 1 next [save_snapshot]
+2026-12-22T21:24:01.439Z workflow.step.started cycleId=2026-12-23#4 nodeId=save_snapshot status=started
+2026-12-22T21:24:01.441Z workflow.step.finished cycleId=2026-12-23#4 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T21:24:01.442Z workflow.checkpointed cycleId=2026-12-23#4 superstep 2 next [score_risk]
+2026-12-22T21:24:01.442Z workflow.step.started cycleId=2026-12-23#4 nodeId=score_risk status=started
+2026-12-22T21:24:01.443Z workflow.step.finished cycleId=2026-12-23#4 nodeId=score_risk status=succeeded attempt=1 durationMs=1
+2026-12-22T21:24:01.444Z workflow.checkpointed cycleId=2026-12-23#4 superstep 3 next [analyst]
+2026-12-22T21:24:01.444Z workflow.step.started cycleId=2026-12-23#4 nodeId=analyst status=started
+2026-12-22T21:24:01.445Z workflow.step.finished cycleId=2026-12-23#4 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-22T21:24:01.446Z workflow.checkpointed cycleId=2026-12-23#4 superstep 4 next [append_findings]
+2026-12-22T21:24:01.446Z workflow.step.started cycleId=2026-12-23#4 nodeId=append_findings status=started
+2026-12-22T21:24:01.448Z workflow.step.finished cycleId=2026-12-23#4 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-22T21:24:01.448Z workflow.checkpointed cycleId=2026-12-23#4 superstep 5 next [final]
+2026-12-22T21:24:01.448Z workflow.step.started cycleId=2026-12-23#4 nodeId=final status=started
+2026-12-22T21:24:01.448Z workflow.step.finished cycleId=2026-12-23#4 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-22T21:24:01.449Z workflow.checkpointed cycleId=2026-12-23#4 superstep 6 next []
+2026-12-22T21:24:01.449Z workflow.checkpointed cycleId=2026-12-23#4 superstep 6 next []
+2026-12-22T21:24:01.449Z cycle.finished cycleId=2026-12-23#4 supersteps=7
+2026-12-22T21:54:00.659Z cycle.started cycleId=2026-12-23#5 fresh run
+2026-12-22T21:54:00.660Z workflow.step.started cycleId=2026-12-23#5 nodeId=input status=started
+2026-12-22T21:54:00.660Z workflow.step.finished cycleId=2026-12-23#5 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-22T21:54:00.660Z workflow.checkpointed cycleId=2026-12-23#5 superstep 0 next [fetch_markets]
+2026-12-22T21:54:00.660Z workflow.step.started cycleId=2026-12-23#5 nodeId=fetch_markets status=started
+2026-12-22T21:54:01.415Z workflow.step.finished cycleId=2026-12-23#5 nodeId=fetch_markets status=succeeded attempt=1 durationMs=755
+2026-12-22T21:54:01.415Z workflow.checkpointed cycleId=2026-12-23#5 superstep 1 next [save_snapshot]
+2026-12-22T21:54:01.415Z workflow.step.started cycleId=2026-12-23#5 nodeId=save_snapshot status=started
+2026-12-22T21:54:01.417Z workflow.step.finished cycleId=2026-12-23#5 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T21:54:01.418Z workflow.checkpointed cycleId=2026-12-23#5 superstep 2 next [score_risk]
+2026-12-22T21:54:01.418Z workflow.step.started cycleId=2026-12-23#5 nodeId=score_risk status=started
+2026-12-22T21:54:01.419Z workflow.step.finished cycleId=2026-12-23#5 nodeId=score_risk status=succeeded attempt=1 durationMs=1
+2026-12-22T21:54:01.420Z workflow.checkpointed cycleId=2026-12-23#5 superstep 3 next [analyst]
+2026-12-22T21:54:01.420Z workflow.step.started cycleId=2026-12-23#5 nodeId=analyst status=started
+2026-12-22T21:54:01.421Z workflow.step.finished cycleId=2026-12-23#5 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-22T21:54:01.421Z workflow.checkpointed cycleId=2026-12-23#5 superstep 4 next [append_findings]
+2026-12-22T21:54:01.421Z workflow.step.started cycleId=2026-12-23#5 nodeId=append_findings status=started
+2026-12-22T21:54:01.423Z workflow.step.finished cycleId=2026-12-23#5 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-22T21:54:01.423Z workflow.checkpointed cycleId=2026-12-23#5 superstep 5 next [final]
+2026-12-22T21:54:01.424Z workflow.step.started cycleId=2026-12-23#5 nodeId=final status=started
+2026-12-22T21:54:01.424Z workflow.step.finished cycleId=2026-12-23#5 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-22T21:54:01.424Z workflow.checkpointed cycleId=2026-12-23#5 superstep 6 next []
+2026-12-22T21:54:01.424Z workflow.checkpointed cycleId=2026-12-23#5 superstep 6 next []
+2026-12-22T21:54:01.424Z cycle.finished cycleId=2026-12-23#5 supersteps=7
+2026-12-22T22:24:00.746Z cycle.started cycleId=2026-12-23#6 fresh run
+2026-12-22T22:24:00.746Z workflow.step.started cycleId=2026-12-23#6 nodeId=input status=started
+2026-12-22T22:24:00.747Z workflow.step.finished cycleId=2026-12-23#6 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-22T22:24:00.747Z workflow.checkpointed cycleId=2026-12-23#6 superstep 0 next [fetch_markets]
+2026-12-22T22:24:00.747Z workflow.step.started cycleId=2026-12-23#6 nodeId=fetch_markets status=started
+2026-12-22T22:24:01.045Z workflow.step.finished cycleId=2026-12-23#6 nodeId=fetch_markets status=succeeded attempt=1 durationMs=298
+2026-12-22T22:24:01.045Z workflow.checkpointed cycleId=2026-12-23#6 superstep 1 next [save_snapshot]
+2026-12-22T22:24:01.045Z workflow.step.started cycleId=2026-12-23#6 nodeId=save_snapshot status=started
+2026-12-22T22:24:01.047Z workflow.step.finished cycleId=2026-12-23#6 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T22:24:01.047Z workflow.checkpointed cycleId=2026-12-23#6 superstep 2 next [score_risk]
+2026-12-22T22:24:01.047Z workflow.step.started cycleId=2026-12-23#6 nodeId=score_risk status=started
+2026-12-22T22:24:01.049Z workflow.step.finished cycleId=2026-12-23#6 nodeId=score_risk status=succeeded attempt=1 durationMs=2
+2026-12-22T22:24:01.050Z workflow.checkpointed cycleId=2026-12-23#6 superstep 3 next [analyst]
+2026-12-22T22:24:01.050Z workflow.step.started cycleId=2026-12-23#6 nodeId=analyst status=started
+2026-12-22T22:24:01.051Z workflow.step.finished cycleId=2026-12-23#6 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-22T22:24:01.051Z workflow.checkpointed cycleId=2026-12-23#6 superstep 4 next [append_findings]
+2026-12-22T22:24:01.052Z workflow.step.started cycleId=2026-12-23#6 nodeId=append_findings status=started
+2026-12-22T22:24:01.053Z workflow.step.finished cycleId=2026-12-23#6 nodeId=append_findings status=succeeded attempt=1 durationMs=1
+2026-12-22T22:24:01.053Z workflow.checkpointed cycleId=2026-12-23#6 superstep 5 next [final]
+2026-12-22T22:24:01.053Z workflow.step.started cycleId=2026-12-23#6 nodeId=final status=started
+2026-12-22T22:24:01.054Z workflow.step.finished cycleId=2026-12-23#6 nodeId=final status=succeeded attempt=1 durationMs=1
+2026-12-22T22:24:01.054Z workflow.checkpointed cycleId=2026-12-23#6 superstep 6 next []
+2026-12-22T22:24:01.054Z workflow.checkpointed cycleId=2026-12-23#6 superstep 6 next []
+2026-12-22T22:24:01.054Z cycle.finished cycleId=2026-12-23#6 supersteps=7
+2026-12-22T22:54:00.711Z cycle.started cycleId=2026-12-23#7 fresh run
+2026-12-22T22:54:00.711Z workflow.step.started cycleId=2026-12-23#7 nodeId=input status=started
+2026-12-22T22:54:00.711Z workflow.step.finished cycleId=2026-12-23#7 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-22T22:54:00.711Z workflow.checkpointed cycleId=2026-12-23#7 superstep 0 next [fetch_markets]
+2026-12-22T22:54:00.712Z workflow.step.started cycleId=2026-12-23#7 nodeId=fetch_markets status=started
+2026-12-22T22:54:01.493Z workflow.step.finished cycleId=2026-12-23#7 nodeId=fetch_markets status=succeeded attempt=1 durationMs=782
+2026-12-22T22:54:01.493Z workflow.checkpointed cycleId=2026-12-23#7 superstep 1 next [save_snapshot]
+2026-12-22T22:54:01.493Z workflow.step.started cycleId=2026-12-23#7 nodeId=save_snapshot status=started
+2026-12-22T22:54:01.495Z workflow.step.finished cycleId=2026-12-23#7 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T22:54:01.495Z workflow.checkpointed cycleId=2026-12-23#7 superstep 2 next [score_risk]
+2026-12-22T22:54:01.495Z workflow.step.started cycleId=2026-12-23#7 nodeId=score_risk status=started
+2026-12-22T22:54:01.497Z workflow.step.finished cycleId=2026-12-23#7 nodeId=score_risk status=succeeded attempt=1 durationMs=2
+2026-12-22T22:54:01.497Z workflow.checkpointed cycleId=2026-12-23#7 superstep 3 next [analyst]
+2026-12-22T22:54:01.498Z workflow.step.started cycleId=2026-12-23#7 nodeId=analyst status=started
+2026-12-22T22:54:01.500Z workflow.step.finished cycleId=2026-12-23#7 nodeId=analyst status=succeeded attempt=1 durationMs=3
+2026-12-22T22:54:01.501Z workflow.checkpointed cycleId=2026-12-23#7 superstep 4 next [append_findings]
+2026-12-22T22:54:01.501Z workflow.step.started cycleId=2026-12-23#7 nodeId=append_findings status=started
+2026-12-22T22:54:01.502Z workflow.step.finished cycleId=2026-12-23#7 nodeId=append_findings status=succeeded attempt=1 durationMs=1
+2026-12-22T22:54:01.502Z workflow.checkpointed cycleId=2026-12-23#7 superstep 5 next [final]
+2026-12-22T22:54:01.502Z workflow.step.started cycleId=2026-12-23#7 nodeId=final status=started
+2026-12-22T22:54:01.503Z workflow.step.finished cycleId=2026-12-23#7 nodeId=final status=succeeded attempt=1 durationMs=1
+2026-12-22T22:54:01.503Z workflow.checkpointed cycleId=2026-12-23#7 superstep 6 next []
+2026-12-22T22:54:01.503Z workflow.checkpointed cycleId=2026-12-23#7 superstep 6 next []
+2026-12-22T22:54:01.504Z cycle.finished cycleId=2026-12-23#7 supersteps=7
+2026-12-22T23:24:00.693Z cycle.started cycleId=2026-12-23#8 fresh run
+2026-12-22T23:24:00.693Z workflow.step.started cycleId=2026-12-23#8 nodeId=input status=started
+2026-12-22T23:24:00.694Z workflow.step.finished cycleId=2026-12-23#8 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-22T23:24:00.694Z workflow.checkpointed cycleId=2026-12-23#8 superstep 0 next [fetch_markets]
+2026-12-22T23:24:00.694Z workflow.step.started cycleId=2026-12-23#8 nodeId=fetch_markets status=started
+2026-12-22T23:24:01.236Z workflow.step.finished cycleId=2026-12-23#8 nodeId=fetch_markets status=succeeded attempt=1 durationMs=542
+2026-12-22T23:24:01.236Z workflow.checkpointed cycleId=2026-12-23#8 superstep 1 next [save_snapshot]
+2026-12-22T23:24:01.236Z workflow.step.started cycleId=2026-12-23#8 nodeId=save_snapshot status=started
+2026-12-22T23:24:01.238Z workflow.step.finished cycleId=2026-12-23#8 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T23:24:01.238Z workflow.checkpointed cycleId=2026-12-23#8 superstep 2 next [score_risk]
+2026-12-22T23:24:01.238Z workflow.step.started cycleId=2026-12-23#8 nodeId=score_risk status=started
+2026-12-22T23:24:01.239Z workflow.step.finished cycleId=2026-12-23#8 nodeId=score_risk status=succeeded attempt=1 durationMs=1
+2026-12-22T23:24:01.240Z workflow.checkpointed cycleId=2026-12-23#8 superstep 3 next [analyst]
+2026-12-22T23:24:01.240Z workflow.step.started cycleId=2026-12-23#8 nodeId=analyst status=started
+2026-12-22T23:24:01.242Z workflow.step.finished cycleId=2026-12-23#8 nodeId=analyst status=succeeded attempt=1 durationMs=2
+2026-12-22T23:24:01.243Z workflow.checkpointed cycleId=2026-12-23#8 superstep 4 next [append_findings]
+2026-12-22T23:24:01.243Z workflow.step.started cycleId=2026-12-23#8 nodeId=append_findings status=started
+2026-12-22T23:24:01.244Z workflow.step.finished cycleId=2026-12-23#8 nodeId=append_findings status=succeeded attempt=1 durationMs=1
+2026-12-22T23:24:01.245Z workflow.checkpointed cycleId=2026-12-23#8 superstep 5 next [final]
+2026-12-22T23:24:01.245Z workflow.step.started cycleId=2026-12-23#8 nodeId=final status=started
+2026-12-22T23:24:01.245Z workflow.step.finished cycleId=2026-12-23#8 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-22T23:24:01.245Z workflow.checkpointed cycleId=2026-12-23#8 superstep 6 next []
+2026-12-22T23:24:01.246Z workflow.checkpointed cycleId=2026-12-23#8 superstep 6 next []
+2026-12-22T23:24:01.246Z cycle.finished cycleId=2026-12-23#8 supersteps=7
+2026-12-22T23:54:00.747Z cycle.started cycleId=2026-12-23#9 fresh run
+2026-12-22T23:54:00.747Z workflow.step.started cycleId=2026-12-23#9 nodeId=input status=started
+2026-12-22T23:54:00.748Z workflow.step.finished cycleId=2026-12-23#9 nodeId=input status=succeeded attempt=1 durationMs=1
+2026-12-22T23:54:00.748Z workflow.checkpointed cycleId=2026-12-23#9 superstep 0 next [fetch_markets]
+2026-12-22T23:54:00.748Z workflow.step.started cycleId=2026-12-23#9 nodeId=fetch_markets status=started
+2026-12-22T23:54:01.264Z workflow.step.finished cycleId=2026-12-23#9 nodeId=fetch_markets status=succeeded attempt=1 durationMs=516
+2026-12-22T23:54:01.264Z workflow.checkpointed cycleId=2026-12-23#9 superstep 1 next [save_snapshot]
+2026-12-22T23:54:01.264Z workflow.step.started cycleId=2026-12-23#9 nodeId=save_snapshot status=started
+2026-12-22T23:54:01.266Z workflow.step.finished cycleId=2026-12-23#9 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-22T23:54:01.266Z workflow.checkpointed cycleId=2026-12-23#9 superstep 2 next [score_risk]
+2026-12-22T23:54:01.266Z workflow.step.started cycleId=2026-12-23#9 nodeId=score_risk status=started
+2026-12-22T23:54:01.269Z workflow.step.finished cycleId=2026-12-23#9 nodeId=score_risk status=succeeded attempt=1 durationMs=3
+2026-12-22T23:54:01.269Z workflow.checkpointed cycleId=2026-12-23#9 superstep 3 next [analyst]
+2026-12-22T23:54:01.269Z workflow.step.started cycleId=2026-12-23#9 nodeId=analyst status=started
+2026-12-22T23:54:01.271Z workflow.step.finished cycleId=2026-12-23#9 nodeId=analyst status=succeeded attempt=1 durationMs=2
+2026-12-22T23:54:01.271Z workflow.checkpointed cycleId=2026-12-23#9 superstep 4 next [append_findings]
+2026-12-22T23:54:01.271Z workflow.step.started cycleId=2026-12-23#9 nodeId=append_findings status=started
+2026-12-22T23:54:01.273Z workflow.step.finished cycleId=2026-12-23#9 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-22T23:54:01.273Z workflow.checkpointed cycleId=2026-12-23#9 superstep 5 next [final]
+2026-12-22T23:54:01.273Z workflow.step.started cycleId=2026-12-23#9 nodeId=final status=started
+2026-12-22T23:54:01.274Z workflow.step.finished cycleId=2026-12-23#9 nodeId=final status=succeeded attempt=1 durationMs=1
+2026-12-22T23:54:01.274Z workflow.checkpointed cycleId=2026-12-23#9 superstep 6 next []
+2026-12-22T23:54:01.274Z workflow.checkpointed cycleId=2026-12-23#9 superstep 6 next []
+2026-12-22T23:54:01.275Z cycle.finished cycleId=2026-12-23#9 supersteps=7
+2026-12-23T00:24:00.748Z cycle.started cycleId=2026-12-23#10 fresh run
+2026-12-23T00:24:00.749Z workflow.step.started cycleId=2026-12-23#10 nodeId=input status=started
+2026-12-23T00:24:00.749Z workflow.step.finished cycleId=2026-12-23#10 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-23T00:24:00.749Z workflow.checkpointed cycleId=2026-12-23#10 superstep 0 next [fetch_markets]
+2026-12-23T00:24:00.749Z workflow.step.started cycleId=2026-12-23#10 nodeId=fetch_markets status=started
+2026-12-23T00:24:01.648Z workflow.step.finished cycleId=2026-12-23#10 nodeId=fetch_markets status=succeeded attempt=1 durationMs=899
+2026-12-23T00:24:01.648Z workflow.checkpointed cycleId=2026-12-23#10 superstep 1 next [save_snapshot]
+2026-12-23T00:24:01.648Z workflow.step.started cycleId=2026-12-23#10 nodeId=save_snapshot status=started
+2026-12-23T00:24:01.650Z workflow.step.finished cycleId=2026-12-23#10 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-23T00:24:01.650Z workflow.checkpointed cycleId=2026-12-23#10 superstep 2 next [score_risk]
+2026-12-23T00:24:01.650Z workflow.step.started cycleId=2026-12-23#10 nodeId=score_risk status=started
+2026-12-23T00:24:01.652Z workflow.step.finished cycleId=2026-12-23#10 nodeId=score_risk status=succeeded attempt=1 durationMs=2
+2026-12-23T00:24:01.652Z workflow.checkpointed cycleId=2026-12-23#10 superstep 3 next [analyst]
+2026-12-23T00:24:01.652Z workflow.step.started cycleId=2026-12-23#10 nodeId=analyst status=started
+2026-12-23T00:24:01.653Z workflow.step.finished cycleId=2026-12-23#10 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-23T00:24:01.654Z workflow.checkpointed cycleId=2026-12-23#10 superstep 4 next [append_findings]
+2026-12-23T00:24:01.654Z workflow.step.started cycleId=2026-12-23#10 nodeId=append_findings status=started
+2026-12-23T00:24:01.655Z workflow.step.finished cycleId=2026-12-23#10 nodeId=append_findings status=succeeded attempt=1 durationMs=1
+2026-12-23T00:24:01.655Z workflow.checkpointed cycleId=2026-12-23#10 superstep 5 next [final]
+2026-12-23T00:24:01.655Z workflow.step.started cycleId=2026-12-23#10 nodeId=final status=started
+2026-12-23T00:24:01.656Z workflow.step.finished cycleId=2026-12-23#10 nodeId=final status=succeeded attempt=1 durationMs=1
+2026-12-23T00:24:01.656Z workflow.checkpointed cycleId=2026-12-23#10 superstep 6 next []
+2026-12-23T00:24:01.656Z workflow.checkpointed cycleId=2026-12-23#10 superstep 6 next []
+2026-12-23T00:24:01.656Z cycle.finished cycleId=2026-12-23#10 supersteps=7
+2026-12-23T00:54:00.732Z cycle.started cycleId=2026-12-23#11 fresh run
+2026-12-23T00:54:00.732Z workflow.step.started cycleId=2026-12-23#11 nodeId=input status=started
+2026-12-23T00:54:00.732Z workflow.step.finished cycleId=2026-12-23#11 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-23T00:54:00.733Z workflow.checkpointed cycleId=2026-12-23#11 superstep 0 next [fetch_markets]
+2026-12-23T00:54:00.733Z workflow.step.started cycleId=2026-12-23#11 nodeId=fetch_markets status=started
+2026-12-23T00:54:01.299Z workflow.step.finished cycleId=2026-12-23#11 nodeId=fetch_markets status=succeeded attempt=1 durationMs=566
+2026-12-23T00:54:01.300Z workflow.checkpointed cycleId=2026-12-23#11 superstep 1 next [save_snapshot]
+2026-12-23T00:54:01.300Z workflow.step.started cycleId=2026-12-23#11 nodeId=save_snapshot status=started
+2026-12-23T00:54:01.301Z workflow.step.finished cycleId=2026-12-23#11 nodeId=save_snapshot status=succeeded attempt=1 durationMs=1
+2026-12-23T00:54:01.302Z workflow.checkpointed cycleId=2026-12-23#11 superstep 2 next [score_risk]
+2026-12-23T00:54:01.302Z workflow.step.started cycleId=2026-12-23#11 nodeId=score_risk status=started
+2026-12-23T00:54:01.303Z workflow.step.finished cycleId=2026-12-23#11 nodeId=score_risk status=succeeded attempt=1 durationMs=1
+2026-12-23T00:54:01.304Z workflow.checkpointed cycleId=2026-12-23#11 superstep 3 next [analyst]
+2026-12-23T00:54:01.304Z workflow.step.started cycleId=2026-12-23#11 nodeId=analyst status=started
+2026-12-23T00:54:01.305Z workflow.step.finished cycleId=2026-12-23#11 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-23T00:54:01.305Z workflow.checkpointed cycleId=2026-12-23#11 superstep 4 next [append_findings]
+2026-12-23T00:54:01.305Z workflow.step.started cycleId=2026-12-23#11 nodeId=append_findings status=started
+2026-12-23T00:54:01.307Z workflow.step.finished cycleId=2026-12-23#11 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-23T00:54:01.307Z workflow.checkpointed cycleId=2026-12-23#11 superstep 5 next [final]
+2026-12-23T00:54:01.307Z workflow.step.started cycleId=2026-12-23#11 nodeId=final status=started
+2026-12-23T00:54:01.307Z workflow.step.finished cycleId=2026-12-23#11 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-23T00:54:01.307Z workflow.checkpointed cycleId=2026-12-23#11 superstep 6 next []
+2026-12-23T00:54:01.308Z workflow.checkpointed cycleId=2026-12-23#11 superstep 6 next []
+2026-12-23T00:54:01.308Z cycle.finished cycleId=2026-12-23#11 supersteps=7
+2026-12-23T01:24:00.729Z cycle.started cycleId=2026-12-23#12 fresh run
+2026-12-23T01:24:00.730Z workflow.step.started cycleId=2026-12-23#12 nodeId=input status=started
+2026-12-23T01:24:00.730Z workflow.step.finished cycleId=2026-12-23#12 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-23T01:24:00.730Z workflow.checkpointed cycleId=2026-12-23#12 superstep 0 next [fetch_markets]
+2026-12-23T01:24:00.730Z workflow.step.started cycleId=2026-12-23#12 nodeId=fetch_markets status=started
+2026-12-23T01:24:01.015Z workflow.step.finished cycleId=2026-12-23#12 nodeId=fetch_markets status=succeeded attempt=1 durationMs=285
+2026-12-23T01:24:01.016Z workflow.checkpointed cycleId=2026-12-23#12 superstep 1 next [save_snapshot]
+2026-12-23T01:24:01.016Z workflow.step.started cycleId=2026-12-23#12 nodeId=save_snapshot status=started
+2026-12-23T01:24:01.018Z workflow.step.finished cycleId=2026-12-23#12 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-23T01:24:01.018Z workflow.checkpointed cycleId=2026-12-23#12 superstep 2 next [score_risk]
+2026-12-23T01:24:01.018Z workflow.step.started cycleId=2026-12-23#12 nodeId=score_risk status=started
+2026-12-23T01:24:01.019Z workflow.step.finished cycleId=2026-12-23#12 nodeId=score_risk status=succeeded attempt=1 durationMs=1
+2026-12-23T01:24:01.020Z workflow.checkpointed cycleId=2026-12-23#12 superstep 3 next [analyst]
+2026-12-23T01:24:01.020Z workflow.step.started cycleId=2026-12-23#12 nodeId=analyst status=started
+2026-12-23T01:24:01.021Z workflow.step.finished cycleId=2026-12-23#12 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-23T01:24:01.022Z workflow.checkpointed cycleId=2026-12-23#12 superstep 4 next [append_findings]
+2026-12-23T01:24:01.022Z workflow.step.started cycleId=2026-12-23#12 nodeId=append_findings status=started
+2026-12-23T01:24:01.024Z workflow.step.finished cycleId=2026-12-23#12 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-23T01:24:01.024Z workflow.checkpointed cycleId=2026-12-23#12 superstep 5 next [final]
+2026-12-23T01:24:01.024Z workflow.step.started cycleId=2026-12-23#12 nodeId=final status=started
+2026-12-23T01:24:01.024Z workflow.step.finished cycleId=2026-12-23#12 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-23T01:24:01.025Z workflow.checkpointed cycleId=2026-12-23#12 superstep 6 next []
+2026-12-23T01:24:01.025Z workflow.checkpointed cycleId=2026-12-23#12 superstep 6 next []
+2026-12-23T01:24:01.025Z cycle.finished cycleId=2026-12-23#12 supersteps=7
+2026-12-23T01:54:00.748Z cycle.started cycleId=2026-12-23#13 fresh run
+2026-12-23T01:54:00.748Z workflow.step.started cycleId=2026-12-23#13 nodeId=input status=started
+2026-12-23T01:54:00.749Z workflow.step.finished cycleId=2026-12-23#13 nodeId=input status=succeeded attempt=1 durationMs=1
+2026-12-23T01:54:00.749Z workflow.checkpointed cycleId=2026-12-23#13 superstep 0 next [fetch_markets]
+2026-12-23T01:54:00.749Z workflow.step.started cycleId=2026-12-23#13 nodeId=fetch_markets status=started
+2026-12-23T01:54:01.020Z workflow.step.finished cycleId=2026-12-23#13 nodeId=fetch_markets status=succeeded attempt=1 durationMs=271
+2026-12-23T01:54:01.020Z workflow.checkpointed cycleId=2026-12-23#13 superstep 1 next [save_snapshot]
+2026-12-23T01:54:01.020Z workflow.step.started cycleId=2026-12-23#13 nodeId=save_snapshot status=started
+2026-12-23T01:54:01.022Z workflow.step.finished cycleId=2026-12-23#13 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-23T01:54:01.022Z workflow.checkpointed cycleId=2026-12-23#13 superstep 2 next [score_risk]
+2026-12-23T01:54:01.022Z workflow.step.started cycleId=2026-12-23#13 nodeId=score_risk status=started
+2026-12-23T01:54:01.024Z workflow.step.finished cycleId=2026-12-23#13 nodeId=score_risk status=succeeded attempt=1 durationMs=2
+2026-12-23T01:54:01.024Z workflow.checkpointed cycleId=2026-12-23#13 superstep 3 next [analyst]
+2026-12-23T01:54:01.024Z workflow.step.started cycleId=2026-12-23#13 nodeId=analyst status=started
+2026-12-23T01:54:01.025Z workflow.step.finished cycleId=2026-12-23#13 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-23T01:54:01.026Z workflow.checkpointed cycleId=2026-12-23#13 superstep 4 next [append_findings]
+2026-12-23T01:54:01.026Z workflow.step.started cycleId=2026-12-23#13 nodeId=append_findings status=started
+2026-12-23T01:54:01.027Z workflow.step.finished cycleId=2026-12-23#13 nodeId=append_findings status=succeeded attempt=1 durationMs=1
+2026-12-23T01:54:01.028Z workflow.checkpointed cycleId=2026-12-23#13 superstep 5 next [final]
+2026-12-23T01:54:01.028Z workflow.step.started cycleId=2026-12-23#13 nodeId=final status=started
+2026-12-23T01:54:01.028Z workflow.step.finished cycleId=2026-12-23#13 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-23T01:54:01.028Z workflow.checkpointed cycleId=2026-12-23#13 superstep 6 next []
+2026-12-23T01:54:01.028Z workflow.checkpointed cycleId=2026-12-23#13 superstep 6 next []
+2026-12-23T01:54:01.029Z cycle.finished cycleId=2026-12-23#13 supersteps=7
+2026-12-23T02:24:00.735Z cycle.started cycleId=2026-12-23#14 fresh run
+2026-12-23T02:24:00.736Z workflow.step.started cycleId=2026-12-23#14 nodeId=input status=started
+2026-12-23T02:24:00.736Z workflow.step.finished cycleId=2026-12-23#14 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-23T02:24:00.737Z workflow.checkpointed cycleId=2026-12-23#14 superstep 0 next [fetch_markets]
+2026-12-23T02:24:00.737Z workflow.step.started cycleId=2026-12-23#14 nodeId=fetch_markets status=started
+2026-12-23T02:24:01.753Z workflow.step.finished cycleId=2026-12-23#14 nodeId=fetch_markets status=succeeded attempt=1 durationMs=1016
+2026-12-23T02:24:01.753Z workflow.checkpointed cycleId=2026-12-23#14 superstep 1 next [save_snapshot]
+2026-12-23T02:24:01.753Z workflow.step.started cycleId=2026-12-23#14 nodeId=save_snapshot status=started
+2026-12-23T02:24:01.755Z workflow.step.finished cycleId=2026-12-23#14 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-23T02:24:01.756Z workflow.checkpointed cycleId=2026-12-23#14 superstep 2 next [score_risk]
+2026-12-23T02:24:01.756Z workflow.step.started cycleId=2026-12-23#14 nodeId=score_risk status=started
+2026-12-23T02:24:01.757Z workflow.step.finished cycleId=2026-12-23#14 nodeId=score_risk status=succeeded attempt=1 durationMs=1
+2026-12-23T02:24:01.758Z workflow.checkpointed cycleId=2026-12-23#14 superstep 3 next [analyst]
+2026-12-23T02:24:01.758Z workflow.step.started cycleId=2026-12-23#14 nodeId=analyst status=started
+2026-12-23T02:24:01.758Z workflow.step.finished cycleId=2026-12-23#14 nodeId=analyst status=succeeded attempt=1 durationMs=0
+2026-12-23T02:24:01.759Z workflow.checkpointed cycleId=2026-12-23#14 superstep 4 next [append_findings]
+2026-12-23T02:24:01.759Z workflow.step.started cycleId=2026-12-23#14 nodeId=append_findings status=started
+2026-12-23T02:24:01.761Z workflow.step.finished cycleId=2026-12-23#14 nodeId=append_findings status=succeeded attempt=1 durationMs=2
+2026-12-23T02:24:01.761Z workflow.checkpointed cycleId=2026-12-23#14 superstep 5 next [final]
+2026-12-23T02:24:01.761Z workflow.step.started cycleId=2026-12-23#14 nodeId=final status=started
+2026-12-23T02:24:01.761Z workflow.step.finished cycleId=2026-12-23#14 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-23T02:24:01.761Z workflow.checkpointed cycleId=2026-12-23#14 superstep 6 next []
+2026-12-23T02:24:01.762Z workflow.checkpointed cycleId=2026-12-23#14 superstep 6 next []
+2026-12-23T02:24:01.762Z cycle.finished cycleId=2026-12-23#14 supersteps=7
+2026-12-23T02:54:00.718Z cycle.started cycleId=2026-12-23#15 fresh run
+2026-12-23T02:54:00.719Z workflow.step.started cycleId=2026-12-23#15 nodeId=input status=started
+2026-12-23T02:54:00.719Z workflow.step.finished cycleId=2026-12-23#15 nodeId=input status=succeeded attempt=1 durationMs=0
+2026-12-23T02:54:00.719Z workflow.checkpointed cycleId=2026-12-23#15 superstep 0 next [fetch_markets]
+2026-12-23T02:54:00.719Z workflow.step.started cycleId=2026-12-23#15 nodeId=fetch_markets status=started
+2026-12-23T02:54:00.993Z workflow.step.finished cycleId=2026-12-23#15 nodeId=fetch_markets status=succeeded attempt=1 durationMs=274
+2026-12-23T02:54:00.994Z workflow.checkpointed cycleId=2026-12-23#15 superstep 1 next [save_snapshot]
+2026-12-23T02:54:00.994Z workflow.step.started cycleId=2026-12-23#15 nodeId=save_snapshot status=started
+2026-12-23T02:54:00.996Z workflow.step.finished cycleId=2026-12-23#15 nodeId=save_snapshot status=succeeded attempt=1 durationMs=2
+2026-12-23T02:54:00.996Z workflow.checkpointed cycleId=2026-12-23#15 superstep 2 next [score_risk]
+2026-12-23T02:54:00.996Z workflow.step.started cycleId=2026-12-23#15 nodeId=score_risk status=started
+2026-12-23T02:54:00.998Z workflow.step.finished cycleId=2026-12-23#15 nodeId=score_risk status=succeeded attempt=1 durationMs=2
+2026-12-23T02:54:00.998Z workflow.checkpointed cycleId=2026-12-23#15 superstep 3 next [analyst]
+2026-12-23T02:54:00.998Z workflow.step.started cycleId=2026-12-23#15 nodeId=analyst status=started
+2026-12-23T02:54:00.999Z workflow.step.finished cycleId=2026-12-23#15 nodeId=analyst status=succeeded attempt=1 durationMs=1
+2026-12-23T02:54:01.000Z workflow.checkpointed cycleId=2026-12-23#15 superstep 4 next [append_findings]
+2026-12-23T02:54:01.000Z workflow.step.started cycleId=2026-12-23#15 nodeId=append_findings status=started
+2026-12-23T02:54:01.001Z workflow.step.finished cycleId=2026-12-23#15 nodeId=append_findings status=succeeded attempt=1 durationMs=1
+2026-12-23T02:54:01.002Z workflow.checkpointed cycleId=2026-12-23#15 superstep 5 next [final]
+2026-12-23T02:54:01.002Z workflow.step.started cycleId=2026-12-23#15 nodeId=final status=started
+2026-12-23T02:54:01.002Z workflow.step.finished cycleId=2026-12-23#15 nodeId=final status=succeeded attempt=1 durationMs=0
+2026-12-23T02:54:01.002Z workflow.checkpointed cycleId=2026-12-23#15 superstep 6 next []
+2026-12-23T02:54:01.002Z workflow.checkpointed cycleId=2026-12-23#15 superstep 6 next []
+2026-12-23T02:54:01.003Z cycle.finished cycleId=2026-12-23#15 supersteps=7
+2026-12-23T02:54:01.067Z report.written /home/hamid/nightshift/night-watch/runs/2026-12-23/morning-report.md
+2026-12-23T02:54:01.067Z night.finished 2026-12-23 morning report written
